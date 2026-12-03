@@ -1,12 +1,17 @@
-.project img{
+.project .content-img
+{
     width: 100%;
     margin: 0px;
 }
-@media (max-width: 920px) {
-    .project .row-flex{
+
+@media (max-width: 920px)
+{
+    .project .row-flex
+    {
         flex-direction: column;
     }
-    .project img
+
+    .project .content-img
     {
         width: 100%;
     }
