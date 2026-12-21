@@ -1,10 +1,12 @@
-﻿namespace project_generator
+﻿using Newtonsoft.Json;
+
+namespace project_generator
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            
         }
     }
 }
