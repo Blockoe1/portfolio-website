@@ -10,7 +10,12 @@ namespace project_generator.commands
         private const string JSON_PARAM_KEY = "key";
         protected override string GetReplacedString(Dictionary<string, string> parameters, in JObject commandJson)
         {
-            return commandJson[parameters[JSON_PARAM_KEY]].ToString();
+            JToken token = commandJson[parameters[JSON_PARAM_KEY]];
+            if (token == null)
+            {
+                throw new NullReferenceException($"No key {parameters[JSON_PARAM_KEY]} found in {commandJson.Path}");
+            }
+            return token.ToString();
         }
     }
 }
