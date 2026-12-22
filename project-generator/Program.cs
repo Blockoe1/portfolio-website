@@ -4,17 +4,13 @@ namespace project_generator
 {
     internal static class Program
     {
-        private const string CATEGORY_KEY = "category";
         private const string TEMPLATE_FILE_NAME = "project-template";
-
-        private static string projectPrefab = "";
         private static CardGenerator cardGenerator = new CardGenerator(Paths.websitePublicDirectory, Paths.htmlObjectsDirectory);
+        private static ProjectGenerator projectGenerator = new ProjectGenerator(Paths.websitePublicDirectory, Paths.htmlObjectsDirectory);
 
 
         static void Main(string[] args)
         {
-            Init();
-
             // Read all project .json files from the projects directory.
             foreach (string projectPath in Directory.GetFiles(Paths.projectsJsonDirectory))
             {
@@ -45,18 +41,6 @@ namespace project_generator
         }
 
         /// <summary>
-        /// Initializes all global public data.
-        /// </summary>
-        private static void Init()
-        {
-            // Read the project-prefab.html and card-prefab.html files.
-            using (StreamReader projectPrefabReader = new(configs.projectPrefabPath))
-            {
-                projectPrefab = projectPrefabReader.ReadToEnd();
-            }
-        }
-
-        /// <summary>
         /// Generates a project.html and card.html files based on the data from the corresponding .json file.
         /// </summary>
         /// <param name="jsonPath"></param>
@@ -72,36 +56,11 @@ namespace project_generator
             }
             JObject projectObj = JObject.Parse(jsonString);
 
-            // Get the subdirectory of the category folder that the project should go in.
-            string projectCategory = projectObj[CATEGORY_KEY]?.ToString() ?? "";
-            string categoryDirectory = Path.Combine(Paths.websitePublicDirectory, projectCategory);
-            if (!Directory.Exists(categoryDirectory))
-            {
-                throw new Exception($"Subdirectory {projectCategory} does not exist in the website folder's public directory.");
-            }
+            // Generate the project first, as it if it fails the card should not be generated.
+            projectGenerator.GenerateFile(projectRawName, projectObj);
 
-            // Get the path to the corresponding project.html and card.html files.
-            string projectHtmlPath = Path.Combine(categoryDirectory, projectRawName + ".html");
-
-            // If the file already exists, then read the existing project.html document.
-            string originalProject = "";
-            if (File.Exists(projectHtmlPath))
-            {
-                using (StreamReader reader = new(projectHtmlPath))
-                {
-                    originalProject = reader.ReadToEnd();
-                }
-            }
-
-            // Apply commands.
-            string projectText = projectPrefab;
-
-
-            // Write the modified project and card text to the output file.
-            using (StreamWriter projectWriter = new(projectHtmlPath, false))
-            {
-                projectWriter.Write(projectText);
-            }
+            // Generate the card.
+            cardGenerator.GenerateFile(projectRawName, projectObj);
         }
     }
 }
