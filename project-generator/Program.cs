@@ -60,7 +60,7 @@ namespace project_generator
             projectObj.Add(RAW_NAME_KEY, projectRawName);
 
             // Generate the project first, as it if it fails the card should not be generated.
-            //projectGenerator.GenerateFile(projectRawName, projectObj);
+            projectGenerator.GenerateFile(projectRawName, projectObj);
 
             // Generate the card.
             cardGenerator.GenerateFile(projectRawName, projectObj);
