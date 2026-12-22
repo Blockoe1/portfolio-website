@@ -4,6 +4,7 @@ namespace project_generator
 {
     internal static class Program
     {
+        public const string RAW_NAME_KEY = "raw-name";
         private const string TEMPLATE_FILE_NAME = "project-template";
         private static CardGenerator cardGenerator = new CardGenerator(Paths.websitePublicDirectory, Paths.htmlObjectsDirectory);
         private static ProjectGenerator projectGenerator = new ProjectGenerator(Paths.websitePublicDirectory, Paths.htmlObjectsDirectory);
@@ -55,6 +56,8 @@ namespace project_generator
                 jsonString = fileReader.ReadToEnd();
             }
             JObject projectObj = JObject.Parse(jsonString);
+            //Add the project's raw name to the json object.
+            projectObj.Add(RAW_NAME_KEY, projectRawName);
 
             // Generate the project first, as it if it fails the card should not be generated.
             //projectGenerator.GenerateFile(projectRawName, projectObj);

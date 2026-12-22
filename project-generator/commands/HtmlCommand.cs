@@ -11,7 +11,7 @@ namespace project_generator.commands
         public string RunCommand(string projectHtml, in JObject projectJson)
         {
             // Use Regex to find all instances of the tag to replace.
-            Regex commandRegex = new Regex($"<{this.GetType().Name}.+>");
+            Regex commandRegex = new Regex($"{{{this.GetType().Name}[^{{}}]*}}");
             Match currentMatch = commandRegex.Match(projectHtml, 0);
             while(currentMatch.Success)
             {
@@ -41,21 +41,21 @@ namespace project_generator.commands
         {
             Dictionary<string, string> parameters = new();
 
-            Regex paramRegex = new Regex("\\s.+=\".+\"");
+            Regex paramRegex = new Regex("\\s.+=.+\\b");
             var matches = paramRegex.Matches(commandString);
             foreach(Match match in matches)
             {
                 Match key = Regex.Match(match.Value, "\\s.+=");
-                Match value = Regex.Match(match.Value, "\".+\"");
-                if (key.Success && value.Success)
+                Match value = Regex.Match(match.Value, "=.+\\b");
+                if (key.Success && value.Success && !parameters.ContainsKey(key.Value))
                 {
-                    parameters.Add(key.Value.Substring(1, key.Value.Length - 2), value.Value.Substring(1, value.Value.Length - 2));
+                    parameters.Add(key.Value.Substring(1, key.Value.Length - 2), value.Value.Substring(1, value.Value.Length - 1));
                 }
             }
 
             return parameters;
         }
 
-        protected abstract string GetReplacedString(Dictionary<string, string> parameters, in  JObject commandJson);
+        protected abstract string GetReplacedString(Dictionary<string, string> parameters, in JObject commandJson);
     }
 }

@@ -33,11 +33,15 @@ namespace project_generator
             // Generate all tags and replace the #tags# marker with the new tags string.
             string[] tags = projectJson["card-tags"].ToObject<string[]>();
             string allTags = "";
-            foreach (string tag in tags)
+            for(int i = 0; i < tags.Length; i++)
             {
-                allTags = tagPrefab.Replace("#tag-string#", tag) + '\n';
+                if (i > 0)
+                {
+                    allTags += '\n';
+                }
+                allTags += tagPrefab.Replace("{tag-string}", tags[i]);
             }
-            cardText = cardText.Replace("#tags#", allTags);
+            cardText = cardText.Replace("{tags}", allTags);
 
             return cardText;
         }
