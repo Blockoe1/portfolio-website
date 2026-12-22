@@ -9,6 +9,12 @@ namespace project_generator
     /// </summary>
     internal class ProjectGenerator
     {
+        private readonly string websitePublicDirectory;
 
+        public ProjectGenerator(in string websitePublicDirectory)
+        {
+            this.websitePublicDirectory = websitePublicDirectory;
+        }
     }
+    
 }

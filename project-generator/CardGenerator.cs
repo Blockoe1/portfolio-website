@@ -8,8 +8,7 @@ namespace project_generator
     internal class CardGenerator
     {
         private const string CARDS_SUBDIRECTORY = "cards";
-        private const string THUMBNAIL_ALT_SUFFIX = "-thumbnail";
-
+        private const string TAGS_JSON_KEY = "card-tags";
         private readonly string websitePublicDirectory;
 
         private readonly string cardPrefab = "";
@@ -30,7 +29,7 @@ namespace project_generator
 
             // Load relevant html objects as strings
             cardPrefab = LoadHtml("card.html");
-            tagPrefab = LoadHtml("tag.html");
+            tagPrefab = LoadHtml("card-tag.html");
 
         }
 
@@ -59,6 +58,18 @@ namespace project_generator
         public string GenerateCard(in string projectRawName, in JObject projectJson)
         {
             string cardText = cardPrefab;
+
+            // Use existing replace command object to replace raw-name, category, display name, and subtitles.
+            // TODO: Make Replace command and utilize it here.
+
+            // Generate all tags and replace the #tags# marker with the new tags string.
+            string[] tags = projectJson[TAGS_JSON_KEY].ToObject<string[]>();
+            string allTags = "";
+            foreach(string tag in tags)
+            {
+                allTags = tagPrefab.Replace("#tag-string#", tag) + '\n';
+            }
+            cardText = cardText.Replace("#tags", allTags);
 
             return cardText;
         }

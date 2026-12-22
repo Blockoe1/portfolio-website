@@ -10,6 +10,7 @@ namespace project_generator
         private static string projectPrefab = "";
         private static CardGenerator cardGenerator = new CardGenerator(Paths.websitePublicDirectory, Paths.htmlObjectsDirectory);
 
+
         static void Main(string[] args)
         {
             Init();
@@ -73,7 +74,7 @@ namespace project_generator
 
             // Get the subdirectory of the category folder that the project should go in.
             string projectCategory = projectObj[CATEGORY_KEY]?.ToString() ?? "";
-            string categoryDirectory = Path.Combine(configs.websitePublicDirectory, projectCategory);
+            string categoryDirectory = Path.Combine(Paths.websitePublicDirectory, projectCategory);
             if (!Directory.Exists(categoryDirectory))
             {
                 throw new Exception($"Subdirectory {projectCategory} does not exist in the website folder's public directory.");

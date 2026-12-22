@@ -7,6 +7,6 @@ namespace project_generator.commands
     /// </summary>
     internal abstract class Command
     {
-        public abstract string ApplyCommand(in string projectHtml, in JObject projectJson, in string baseHtml);
+        public abstract string ApplyCommand(in string projectHtml, in JObject projectJson);
     }
 }

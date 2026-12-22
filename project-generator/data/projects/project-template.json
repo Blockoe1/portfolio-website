@@ -3,7 +3,7 @@
   "category": "game-projects",
   "subtitle": "This is a really cool project!",
   "card-tags": [
-    "Tag1",
+    "<span class=\"abv-only\">Genre: </span>#Genre\"",
     "Tag2",
     "Tag3"
   ],
