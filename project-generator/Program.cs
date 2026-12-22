@@ -57,7 +57,7 @@ namespace project_generator
             JObject projectObj = JObject.Parse(jsonString);
 
             // Generate the project first, as it if it fails the card should not be generated.
-            projectGenerator.GenerateFile(projectRawName, projectObj);
+            //projectGenerator.GenerateFile(projectRawName, projectObj);
 
             // Generate the card.
             cardGenerator.GenerateFile(projectRawName, projectObj);

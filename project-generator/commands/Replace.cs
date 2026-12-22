@@ -7,9 +7,10 @@ namespace project_generator.commands
     /// </summary>
     internal class Replace : HtmlCommand
     {
+        private const string JSON_PARAM_KEY = "key";
         protected override string GetReplacedString(Dictionary<string, string> parameters, in JObject commandJson)
         {
-            throw new NotImplementedException();
+            return commandJson[parameters[JSON_PARAM_KEY]].ToString();
         }
     }
 }
