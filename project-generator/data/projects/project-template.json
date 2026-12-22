@@ -1,0 +1,37 @@
+{
+  "display-name": "Name",
+  "category": "game-projects",
+  "subtitle": "This is a really cool project!",
+  "card-tags": [
+    "Tag1",
+    "Tag2",
+    "Tag3"
+  ],
+  "banner": {
+    "type": "img",
+    "link": ""
+  },
+  "top-buttons": [
+    {
+      "text": "itch.io",
+      "link": "https://evandalygamedesign.itch.io/pinewood-deerby"
+    }
+  ],
+  "team-size": "4",
+  "duration": "2 Days",
+  "roles": "Programmer, Designer",
+  "engine": "Unity",
+  "description": "This was a really cool project that I did work on and is definitely not just a dummy test project",
+  "slideshow-main": [
+    {
+      "path": "",
+      "caption": ""
+    }
+  ],
+  "individual-contributions": [
+    "Contribution 1",
+    "Contribution 2",
+    "Contribution 3"
+  ]
+
+}

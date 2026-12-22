@@ -1,0 +1,22 @@
+{
+  "display-name": "Name",
+  "category": "game-porjects",
+  "subtitle": "This is a really cool project!",
+  "team-size": "4",
+  "duration": "2 Days",
+  "roles": "Programmer, Designer",
+  "engine": "Unity",
+  "description": "This was a really cool project that I did work on and is definitely not just a dummy test project",
+  "individual-contributions": [
+    "Contribution 1",
+    "Contribution 2",
+    "Contribution 3"
+  ],
+  "top-buttons": [
+    {
+      "text": "itch.io",
+      "link": "https://evandalygamedesign.itch.io/pinewood-deerby"
+    }
+  ]
+
+}
