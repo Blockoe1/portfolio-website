@@ -44,6 +44,24 @@
     "<strong>Contribution 1</strong>",
     "Contribution 2",
     "Contribution 3"
+  ],
+  "slideshow-engine": [
+    {
+      "file": "screenshot-1.jpg",
+      "caption": "Screenshot 1"
+    },
+    {
+      "file": "screenshot-2.jpg",
+      "caption": "Screenshot 2"
+    },
+    {
+      "file": "screenshot-3.jpg",
+      "caption": "Screenshot 3"
+    },
+    {
+      "file": "screenshot-4.jpg",
+      "caption": "Screenshot 4"
+    }
   ]
 
 }

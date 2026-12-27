@@ -130,15 +130,15 @@ namespace project_generator
         private string ApplySectionOverrides(string htmlText, in string htmlPath)
         {
             // If the file already exists, then read the existing project.html document.
-            string originalProject = "";
+            string originalText = "";
             if (File.Exists(htmlPath))
             {
                 using (StreamReader reader = new(htmlPath))
                 {
-                    originalProject = reader.ReadToEnd();
+                    originalText = reader.ReadToEnd();
                 }
             }
-            if (originalProject != "")
+            if (originalText != "")
             {
                 // TODO: Process section overrides.
             }
