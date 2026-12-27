@@ -5,18 +5,24 @@ using System.Reflection;
 namespace project_generator
 {
     /// <summary>
-    /// Responsible for generating the project.html page from a project's .json representation.
+    /// Responsible for loading and processing commands run on an html document.
     /// </summary>
-    internal class ProjectGenerator : HtmlGenerator
+    internal class HtmlProcessor
     {
-        private const string CATEGORY_KEY = "category";
+        private static readonly HtmlCommand[] commands;
+        private readonly string htmlObjectDirectory;
+        protected readonly string websitePublicDirectory;
 
-        private readonly HtmlCommand[] commands;
-
-        public ProjectGenerator(in string websitePublicDirectory, in string htmlObjectDirectory)
-            : base(websitePublicDirectory, htmlObjectDirectory, "project-page.html")
+        static HtmlProcessor()
         {
-            this.commands = GetAllCommands();
+            
+            commands = GetAllCommands();
+        }
+
+        public HtmlProcessor(in string websitePublicDirectory, in string htmlObjectDirectory)
+        {
+            this.websitePublicDirectory = websitePublicDirectory;
+            this.htmlObjectDirectory = htmlObjectDirectory;
         }
 
         /// <summary>
@@ -24,7 +30,7 @@ namespace project_generator
         /// </summary>
         /// <returns></returns>
         /// <exception cref="Exception"></exception>
-        private HtmlCommand[] GetAllCommands()
+        private static HtmlCommand[] GetAllCommands()
         {
             //TODO: Use reflection to initialize an array of all commands to be run.
             List<HtmlCommand> commands = new();
@@ -63,41 +69,65 @@ namespace project_generator
         /// <param name="t1"></param>
         /// <param name="t2"></param>
         /// <returns></returns>
-        public static bool IsClassOrSubclass(Type t1, Type t2)
+        private static bool IsClassOrSubclass(Type t1, Type t2)
         {
             return t1 == t2 || t1.IsSubclassOf(t2) || t2.IsSubclassOf(t1);
         }
 
         /// <summary>
-        /// Creates the contents of the project.html file based on the prefab
+        /// Loads an html object from the htmlObjects directory.
         /// </summary>
-        /// <param name="projectRawName"></param>
-        /// <param name="projectJson"></param>
-        /// <param name="htmlPath"></param>
+        /// <param name="fileName"></param>
         /// <returns></returns>
-        public override string GenerateHtmlString(in string projectRawName, in JObject projectJson, in string htmlPath)
+        public string LoadHtmlObject(string fileName)
         {
-            string projectText = prefabString;
-            // Apply section overrides from the original document.
-            projectText = ApplySectionOverrides(projectText, htmlPath);
-
-            // Apply commands.
-            foreach(HtmlCommand command in commands)
+            string htmlPath = Path.Combine(htmlObjectDirectory, fileName + ".html");
+            using (StreamReader fileReader = new(htmlPath))
             {
-                projectText = command.RunCommand(projectText, projectJson);
+                return fileReader.ReadToEnd();
+            }
+        }
+
+        public void WriteHtmlFile(in string projectRawName, in JObject projectJson, in string prefabFile, in string subdirectory)
+        {
+            string htmlPath = Path.Combine(websitePublicDirectory, subdirectory, projectRawName + ".html");
+
+            string htmlText = LoadHtmlObject(prefabFile);
+
+            htmlText = ApplySectionOverrides(htmlText, htmlPath);
+            htmlText = ApplyCommands(htmlText, projectJson);
+
+            using (StreamWriter fileWriter = new(htmlPath, false))
+            {
+                fileWriter.Write(htmlText);
+            }
+        }
+
+        /// <summary>
+        /// Applies commands to a given .html string.
+        /// </summary>
+        /// <param name="htmlString"></param>
+        /// <param name="projectJson"></param>
+        /// <returns></returns>
+        public string ApplyCommands(string htmlString, in JObject projectJson)
+        {
+            // Apply commands.
+            foreach (HtmlCommand command in commands)
+            {
+                htmlString = command.RunCommand(htmlString, projectJson, this);
             }
 
             // Write the modified project and card text to the output file.
-            return projectText;
+            return htmlString;
         }
 
         /// <summary>
         /// Applies prefab overrides of sections marked as override on the main file.
         /// </summary>
-        /// <param name="projectText"></param>
+        /// <param name="htmlText"></param>
         /// <param name="htmlPath"></param>
         /// <returns></returns>
-        private string ApplySectionOverrides(string projectText, in string htmlPath)
+        private string ApplySectionOverrides(string htmlText, in string htmlPath)
         {
             // If the file already exists, then read the existing project.html document.
             string originalProject = "";
@@ -112,27 +142,7 @@ namespace project_generator
             {
                 // TODO: Process section overrides.
             }
-
-
-            return projectText;
-        }
-
-        /// <summary>
-        /// Gets the subdirectory corresponding to a project's category to save it's project.html file to.
-        /// </summary>
-        /// <param name="projectJson"></param>
-        /// <returns></returns>
-        /// <exception cref="Exception"></exception>
-        protected override string GetSubdirectory(in JObject projectJson)
-        {
-            // Get the subdirectory of the category folder that the project should go in.
-            string projectCategory = projectJson[CATEGORY_KEY]?.ToString() ?? "";
-            if (!Directory.Exists(Path.Combine(Paths.websitePublicDirectory, projectCategory)))
-            {
-                throw new Exception($"Subdirectory {projectCategory} does not exist in the website folder's public directory.");
-            }
-            return projectCategory;
+            return htmlText;
         }
     }
-
 }

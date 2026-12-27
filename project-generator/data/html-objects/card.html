@@ -1,15 +1,15 @@
 <div class="project-card">
-    <a href="/{Replace key=category}/{Replace key=raw-name}.html">
-        <img src="/assets/{Replace key=raw-name}/thumbnail.png" alt="{Replace key=raw-name}-thumbnail">
+    <a href="/{Replace jkey=category}/{Replace jkey=raw-name}.html">
+        <img src="/assets/{Replace jkey=raw-name}/thumbnail.png" alt="{Replace jkey=raw-name}-thumbnail">
     <div class="card-text">
         <h1 class="text-header">
-            {Replace key=display-name}
+            {Replace jkey=display-name}
         </h1>
         <ul>
-{tags}
+            {MultiInsert jkey=card-tags html=card-tag}
         </ul>
         <p>
-            {Replace key=subtitle}
+            {Replace jkey=subtitle}
         </p>
     </div>
 </a>

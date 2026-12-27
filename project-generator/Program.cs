@@ -6,9 +6,10 @@ namespace project_generator
     {
         public const string RAW_NAME_KEY = "raw-name";
         private const string TEMPLATE_FILE_NAME = "project-template";
-        private static CardGenerator cardGenerator = new CardGenerator(Paths.websitePublicDirectory, Paths.htmlObjectsDirectory);
-        private static ProjectGenerator projectGenerator = new ProjectGenerator(Paths.websitePublicDirectory, Paths.htmlObjectsDirectory);
+        private const string CATEGORY_KEY = "category";
 
+        private static readonly HtmlProcessor htmlProcessor = 
+            new HtmlProcessor(Paths.websitePublicDirectory, Paths.htmlObjectsDirectory);
 
         static void Main(string[] args)
         {
@@ -21,15 +22,7 @@ namespace project_generator
                     continue;
                 }
 
-                try
-                {
-                    GenerateProject(projectPath);
-                }
-                catch (Exception ex)
-                {
-                    Console.WriteLine($"Exception occurred while generating project " +
-                        $"{Path.GetFileNameWithoutExtension(projectPath)}.json:\n{ex}");
-                }
+                GenerateProject(projectPath);
             }
 
             Console.WriteLine("\n\nFinished generating projects.\nPress enter key to exit...");
@@ -48,6 +41,26 @@ namespace project_generator
         private static void GenerateProject(string jsonPath)
         {
             string projectRawName = Path.GetFileNameWithoutExtension(jsonPath);
+            try
+            {
+                JObject projectJson = GetJObject(jsonPath);
+
+                // Write the project page file.
+                htmlProcessor.WriteHtmlFile(projectRawName, projectJson, "project-page", GetProjectSubdirectory(projectJson));
+                // Write the card file.
+                htmlProcessor.WriteHtmlFile(projectRawName, projectJson, "card", "cards");
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Exception occurred while generating project " +
+                    $"{projectRawName}.json:\n{ex}");
+            }
+            
+        }
+
+        public static JObject GetJObject(string jsonPath)
+        {
+            string projectRawName = Path.GetFileNameWithoutExtension(jsonPath);
 
             // Read the contents of the json as a dictionary of strings for commands to reference.
             string jsonString = "";
@@ -59,11 +72,24 @@ namespace project_generator
             //Add the project's raw name to the json object.
             projectObj.Add(RAW_NAME_KEY, projectRawName);
 
-            // Generate the project first, as it if it fails the card should not be generated.
-            projectGenerator.GenerateFile(projectRawName, projectObj);
+            return projectObj;
+        }
 
-            // Generate the card.
-            cardGenerator.GenerateFile(projectRawName, projectObj);
+        /// <summary>
+        /// Gets the subdirectory corresponding to a project's category to save it's project.html file to.
+        /// </summary>
+        /// <param name="projectJson"></param>
+        /// <returns></returns>
+        /// <exception cref="Exception"></exception>
+        public static string GetProjectSubdirectory(in JObject projectJson)
+        {
+            // Get the subdirectory of the category folder that the project should go in.
+            string projectCategory = projectJson[CATEGORY_KEY]?.ToString() ?? "";
+            if (!Directory.Exists(Path.Combine(Paths.websitePublicDirectory, projectCategory)))
+            {
+                throw new Exception($"Subdirectory {projectCategory} does not exist in the website folder's public directory.");
+            }
+            return projectCategory;
         }
     }
 }

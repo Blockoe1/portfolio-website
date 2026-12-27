@@ -7,15 +7,10 @@ namespace project_generator.commands
     /// </summary>
     internal class Replace : HtmlCommand
     {
-        private const string JSON_PARAM_KEY = "key";
-        protected override string GetReplacedString(Dictionary<string, string> parameters, in JObject commandJson)
+        
+        protected override string GetReplacedString(Dictionary<string, string> parameters, in JObject commandJson, in HtmlProcessor processor)
         {
-            JToken token = commandJson[parameters[JSON_PARAM_KEY]];
-            if (token == null)
-            {
-                throw new NullReferenceException($"No key {parameters[JSON_PARAM_KEY]} found in {commandJson.Path}");
-            }
-            return token.ToString();
+            return GetJson(commandJson, parameters[JSON_KEY]).ToString();
         }
     }
 }
