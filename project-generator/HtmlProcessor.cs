@@ -1,6 +1,5 @@
 ﻿using Newtonsoft.Json.Linq;
 using project_generator.commands;
-using System.Diagnostics;
 using System.Reflection;
 using System.Text.RegularExpressions;
 
