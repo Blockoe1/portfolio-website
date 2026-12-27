@@ -8,8 +8,6 @@ namespace project_generator.commands
     /// </summary>
     internal abstract class HtmlCommand
     {
-        // If jobj is used as the json key, then it uses the entire JObject as a string.
-        protected const string SELF_OBJ_KEY = "jobj";
         // Key used in commands to denote which json token should be used for this command.
         protected const string  JSON_KEY = "jkey";
         public string RunCommand(string projectHtml, in JObject projectJson, in HtmlProcessor processor)
@@ -19,7 +17,10 @@ namespace project_generator.commands
             Match currentMatch = commandRegex.Match(projectHtml, 0);
             while(currentMatch.Success)
             {
-                string replacementString = GetReplacedString(GetCommandParams(currentMatch.Value), projectJson, processor);
+                // Get the proper indentation, so that indentation matches.
+                string indent = GetIndentation(projectHtml, currentMatch.Index);
+
+                string replacementString = ApplyIndent(GetReplacedString(GetCommandParams(currentMatch.Value), projectJson, processor), indent);
                 if (replacementString == currentMatch.Value)
                 {
                     throw new StackOverflowException("Infinite HtmlCommand found.");
@@ -36,6 +37,27 @@ namespace project_generator.commands
             return projectHtml;
         }
 
+        private static string GetIndentation(string projectHtml, int index)
+        {
+            string indent = string.Empty;
+            while (projectHtml[index] != '\n' && index > 0)
+            {
+                index--;
+            }
+            index++;
+            while (projectHtml[index] == ' ')
+            {
+                indent += ' ';
+                index++;
+            }
+            return indent;
+        }
+
+        private static string ApplyIndent(in string htmlString, in string indent)
+        {
+            return htmlString.Replace("\n", "\n" + indent);
+        }
+
         /// <summary>
         /// Extracts all parameters of the command tag.
         /// </summary>
@@ -45,12 +67,12 @@ namespace project_generator.commands
         {
             Dictionary<string, string> parameters = new();
 
-            Regex paramRegex = new Regex("\\s.+=.+\\b");
+            Regex paramRegex = new Regex("\\s[^=]+=[^=} ]+");
             var matches = paramRegex.Matches(commandString);
             foreach(Match match in matches)
             {
-                Match key = Regex.Match(match.Value, "\\s.+=");
-                Match value = Regex.Match(match.Value, "=.+\\b");
+                Match key = Regex.Match(match.Value, "\\s[^=]+=");
+                Match value = Regex.Match(match.Value, "=[^=} ]+");
                 if (key.Success && value.Success && !parameters.ContainsKey(key.Value))
                 {
                     parameters.Add(key.Value.Substring(1, key.Value.Length - 2), value.Value.Substring(1, value.Value.Length - 1));
@@ -62,10 +84,6 @@ namespace project_generator.commands
 
         protected JToken GetJson(in JObject obj, string key)
         {
-            if (key == SELF_OBJ_KEY)
-            {
-                return obj;
-            }
             JToken? token = obj[key];
             if (token == null)
             {

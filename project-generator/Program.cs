@@ -49,6 +49,8 @@ namespace project_generator
                 htmlProcessor.WriteHtmlFile(projectRawName, projectJson, "project-page", GetProjectSubdirectory(projectJson));
                 // Write the card file.
                 htmlProcessor.WriteHtmlFile(projectRawName, projectJson, "card", "cards");
+
+                Console.WriteLine($"Succesfully generated {projectRawName}");
             }
             catch (Exception ex)
             {

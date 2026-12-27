@@ -3,9 +3,9 @@
   "category": "game-projects",
   "subtitle": "This is a really cool project!",
   "card-tags": [
-    "<span class=\"abv-only\">Genre: </span>#Genre\"",
-    "Tag2",
-    "Tag3"
+    { "tag-string": "<span class=\"abv-only\">Genre: </span>#Genre\"" },
+    { "tag-string": "Tag2" },
+    { "tag-string": "Tag3" }
   ],
   "banner": {
     "type": "img",
