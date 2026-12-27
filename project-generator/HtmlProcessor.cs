@@ -1,6 +1,8 @@
 ﻿using Newtonsoft.Json.Linq;
 using project_generator.commands;
+using System.Diagnostics;
 using System.Reflection;
+using System.Text.RegularExpressions;
 
 namespace project_generator
 {
@@ -9,9 +11,11 @@ namespace project_generator
     /// </summary>
     internal class HtmlProcessor
     {
+        private const string OVERRIDE_PATTERN = "OVERRIDE";
+
         private static readonly HtmlCommand[] commands;
         private readonly string htmlObjectDirectory;
-        protected readonly string websitePublicDirectory;
+        protected readonly string websitePublicDirectory; 
 
         static HtmlProcessor()
         {
@@ -141,6 +145,32 @@ namespace project_generator
             if (originalText != "")
             {
                 // TODO: Process section overrides.
+                Regex overrideRegex = new Regex("<!--{OVERRIDE [^<>!{}]+}-->");
+                IEnumerable<Match> matches = overrideRegex.Matches(originalText);
+                foreach(Match match in matches)
+                {
+                    Match sectionMatch = Regex.Match(match.Value, "{.+}");
+                    string section = sectionMatch.Value[1..(sectionMatch.Length - 1)].Replace(OVERRIDE_PATTERN, "").Replace(" ", "");
+                    // Get the original text to replace.
+                    Regex endRegex = new Regex($"<!--{{/{section}}}-->");
+                    Match endMatch = endRegex.Match(originalText, match.Index);
+                    if (endMatch.Success)
+                    {
+                        string originalContents = originalText.Substring(match.Index, endMatch.Index + endMatch.Length - match.Index);
+
+                        // Find the corresponding section in the new text and replace 
+                        Regex templateStartRegex = new Regex($"<!--{{{section}}}-->");
+                        Match templateStartMatch = templateStartRegex.Match(htmlText);
+                        Regex templateEndRegex = new Regex($"<!--{{/{section}}}-->");
+                        Match templateEndMatch = templateEndRegex.Match(htmlText, templateStartMatch.Index);
+                        if (templateStartMatch.Success && templateEndMatch.Success)
+                        {
+                            htmlText = htmlText.Remove(templateStartMatch.Index, 
+                                templateEndMatch.Index - templateStartMatch.Index + templateEndMatch.Length);
+                            htmlText = htmlText.Insert(templateStartMatch.Index, originalContents);
+                        }
+                    }
+                }
             }
             return htmlText;
         }
