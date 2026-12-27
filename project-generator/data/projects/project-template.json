@@ -3,9 +3,9 @@
   "category": "game-projects",
   "subtitle": "This is a really cool project!",
   "card-tags": [
-    { "auto": "<span class=\"abv-only\">Genre: </span>#Genre\"" },
-    { "auto": "Tag2" },
-    { "auto": "Tag3" }
+    "<span class=\"abv-only\">Genre: </span>#Genre\"",
+    "Tag2",
+    "Tag3"
   ],
   "banner": {
     "type": "img",
@@ -41,9 +41,9 @@
     }
   ],
   "individual-contributions": [
-    { "auto": "<strong>Contribution 1</strong>" },
-    { "auto": "Contribution 2" },
-    { "auto": "Contribution 3" }
+    "<strong>Contribution 1</strong>",
+    "Contribution 2",
+    "Contribution 3"
   ]
 
 }

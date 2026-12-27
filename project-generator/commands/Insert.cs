@@ -9,6 +9,7 @@ namespace project_generator.commands
     internal class Insert : HtmlCommand
     {
         protected const string HTML_OBJ_KEY = "html";
+        private const string AUTO_OBJECT_KEY = "auto";
         protected override string GetReplacedString(Dictionary<string, string> parameters, in JObject currentJson, in JObject projectJson, in HtmlProcessor processor)
         {
             string replaceString = "";
@@ -20,11 +21,19 @@ namespace project_generator.commands
                 bool isFirst = true;
                 foreach(JToken arrayToken in arrayObjects)
                 {
-                    if (arrayToken.Type != JTokenType.Object)
+                    JObject arraySubJson;
+                    if (arrayToken.Type == JTokenType.Object)
                     {
-                        throw new JsonException($"Invalid token type {arrayToken.Type} used for insert command.");
+                        arraySubJson = arrayToken.ToObject<JObject>();
                     }
-                    JObject arraySubJson = arrayToken.ToObject<JObject>();
+                    else
+                    {
+                        // If the array token isn't an object, create one as a wrapper around the token's value, which
+                        // will be stored under the "auto" key.
+                        arraySubJson = new JObject();
+                        arraySubJson.Add(AUTO_OBJECT_KEY, arrayToken);
+                    }
+                    
                     string htmlString = "";
                     if (!isFirst)
                     {
