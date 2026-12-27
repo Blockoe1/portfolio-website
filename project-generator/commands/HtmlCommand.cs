@@ -10,7 +10,7 @@ namespace project_generator.commands
     {
         // Key used in commands to denote which json token should be used for this command.
         protected const string  JSON_KEY = "jkey";
-        public string RunCommand(string projectHtml, in JObject projectJson, in HtmlProcessor processor)
+        public string RunCommand(string projectHtml, in JObject currentJson, in JObject projectJson, in HtmlProcessor processor)
         {
             // Use Regex to find all instances of the tag to replace.
             Regex commandRegex = new Regex($"{{{this.GetType().Name}[^{{}}]*}}");
@@ -20,7 +20,7 @@ namespace project_generator.commands
                 // Get the proper indentation, so that indentation matches.
                 string indent = GetIndentation(projectHtml, currentMatch.Index);
 
-                string replacementString = ApplyIndent(GetReplacedString(GetCommandParams(currentMatch.Value), projectJson, processor), indent);
+                string replacementString = ApplyIndent(GetReplacedString(GetCommandParams(currentMatch.Value), currentJson, projectJson, processor), indent);
                 if (replacementString == currentMatch.Value)
                 {
                     throw new StackOverflowException("Infinite HtmlCommand found.");
@@ -92,6 +92,7 @@ namespace project_generator.commands
             return token;
         }
 
-        protected abstract string GetReplacedString(Dictionary<string, string> parameters, in JObject commandJson, in HtmlProcessor processor);
+        protected abstract string GetReplacedString(Dictionary<string, string> parameters, in JObject currentJson, 
+            in JObject projectJson, in HtmlProcessor processor);
     }
 }

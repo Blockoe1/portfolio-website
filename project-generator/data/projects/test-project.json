@@ -3,13 +3,13 @@
   "category": "game-projects",
   "subtitle": "This is a really cool project!",
   "card-tags": [
-    { "tag-string": "<span class=\"abv-only\">Genre: </span>#Genre\"" },
-    { "tag-string": "Tag2" },
-    { "tag-string": "Tag3" }
+    { "auto": "<span class=\"abv-only\">Genre: </span>#Genre\"" },
+    { "auto": "Tag2" },
+    { "auto": "Tag3" }
   ],
   "banner": {
     "type": "img",
-    "link": ""
+    "link": "banner.jpg"
   },
   "top-buttons": [
     {
@@ -24,14 +24,26 @@
   "description": "This was a really cool project that I did work on and is definitely not just a dummy test project",
   "slideshow-main": [
     {
-      "path": "",
-      "caption": ""
+      "file": "screenshot-1.jpg",
+      "caption": "Screenshot 1"
+    },
+    {
+      "file": "screenshot-2.jpg",
+      "caption": "Screenshot 2"
+    },
+    {
+      "file": "screenshot-3.jpg",
+      "caption": "Screenshot 3"
+    },
+    {
+      "file": "screenshot-4.jpg",
+      "caption": "Screenshot 4"
     }
   ],
   "individual-contributions": [
-    { "contribution-text": "<strong>Contribution 1</strong>" },
-    { "contribution-text": "Contribution 2" },
-    { "contribution-text": "Contribution 3" }
+    { "auto": "<strong>Contribution 1</strong>" },
+    { "auto": "Contribution 2" },
+    { "auto": "Contribution 3" }
   ]
 
 }

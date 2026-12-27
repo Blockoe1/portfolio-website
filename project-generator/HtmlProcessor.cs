@@ -95,7 +95,7 @@ namespace project_generator
             string htmlText = LoadHtmlObject(prefabFile);
 
             htmlText = ApplySectionOverrides(htmlText, htmlPath);
-            htmlText = ApplyCommands(htmlText, projectJson);
+            htmlText = ApplyCommands(htmlText, projectJson, projectJson);
 
             using (StreamWriter fileWriter = new(htmlPath, false))
             {
@@ -107,14 +107,14 @@ namespace project_generator
         /// Applies commands to a given .html string.
         /// </summary>
         /// <param name="htmlString"></param>
-        /// <param name="projectJson"></param>
+        /// <param name="currentJson"></param>
         /// <returns></returns>
-        public string ApplyCommands(string htmlString, in JObject projectJson)
+        public string ApplyCommands(string htmlString, in JObject currentJson, in JObject projectJson)
         {
             // Apply commands.
             foreach (HtmlCommand command in commands)
             {
-                htmlString = command.RunCommand(htmlString, projectJson, this);
+                htmlString = command.RunCommand(htmlString, currentJson, projectJson, this);
             }
 
             // Write the modified project and card text to the output file.

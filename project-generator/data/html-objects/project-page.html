@@ -41,8 +41,7 @@
                 <h1 class="text-title">{Replace jkey=display-name}</h1>
                 <!-- Tagline -->
                 <h2 class="text-subhead">{Replace jkey=subtitle}</h2>
-                <!-- <img src="" alt="" class="fill-img"> -->
-                <iframe src="" frameborder="0" class="fill-img"></iframe>
+                {Banner jkey=banner}
             </section>
 
             <!-- Download Link -->
@@ -73,7 +72,7 @@
                     {Replace jkey=description}
                 </p>
                 <!-- Slideshow -->
-                <div class="slideshow">
+                <!--<div class="slideshow">
                     <div class="slide-arrow prev">
                         <span>&#10094;</span>
                     </div>
@@ -83,7 +82,8 @@
                     <div class="slide current"><img src="#" alt="screenshot-1"></div>
                     <div class="slide next"><img src="#" alt="screenshot-2"></div>
                     <div class="slide prev"><img src="#" alt="screenshot-3"></div>
-                </div>
+                </div>-->
+                {Slideshow jkey=slideshow-main}
             </section>
         </div>
 

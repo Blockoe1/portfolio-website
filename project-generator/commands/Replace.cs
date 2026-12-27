@@ -8,9 +8,10 @@ namespace project_generator.commands
     internal class Replace : HtmlCommand
     {
         
-        protected override string GetReplacedString(Dictionary<string, string> parameters, in JObject commandJson, in HtmlProcessor processor)
+        protected override string GetReplacedString(Dictionary<string, string> parameters, in JObject currentJson, 
+            in JObject projectJson, in HtmlProcessor processor)
         {
-            return GetJson(commandJson, parameters[JSON_KEY]).ToString();
+            return GetJson(currentJson, parameters[JSON_KEY]).ToString();
         }
     }
 }
