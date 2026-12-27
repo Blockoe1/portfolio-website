@@ -29,9 +29,9 @@
     }
   ],
   "individual-contributions": [
-    "Contribution 1",
-    "Contribution 2",
-    "Contribution 3"
+    { "contribution-text": "<strong>Contribution 1</strong>" },
+    { "contribution-text": "Contribution 2" },
+    { "contribution-text": "Contribution 3" }
   ]
 
 }
