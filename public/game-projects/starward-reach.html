@@ -5,27 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Starward Reach - Arcadia Koederitz's Portfolio</title>
-    <!-- Font Import -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Fira+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600;1,700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Fira+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600;1,700&display=swap"
+          rel="stylesheet">
 
-    <!-- Set Website Icon-->
     <link rel="shortcut icon" href="/assets/favicon.ico" type="image/x-icon">
 
-    <!-- Import FontAwesome Icons-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
+          integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-    <!--{Stylesheets}-->
     <link rel="stylesheet" href="/css/main.css" type="text/css">
     <link rel="stylesheet" href="/css/project.css" type="text/css">
-    <!--{/Stylesheets}-->
+    
 
-    <!-- Import template HTML scripts -->
     <script src="/js/jquery.js" type="text/javascript"></script>
     <script src="/js/import.js" type="text/javascript"></script>
     <script src="/js/slideshow.js" type="text/javascript"></script>
@@ -34,55 +29,68 @@
 <body>
     <div data-import="/imports/navbar" data-script="/js/navbar"></div>
 
-    <!-- Page Content -->
+    <!--#PageContent#-->
     <div class="project page-content">
-        <div class="container-s center-content">
-            <!--{Title}-->
-            <section class="title center-content">
-                <h1 class="text-title">Starward Reach</h1>
-                <h2 class="text-subhead">Help a young girl reach for the stars in this 2D hand-drawn platformer
-                    roguelike!</h2>
-                <img src="/assets/starward-reach/banner.png" class="fill-img">
-            </section>
-            <!--{/Title}-->
 
-            <!--{TopButtons}-->
-            <section class="links center-content">
-                <a href="https://blockoe1.itch.io/starward-reach" target="_blank" class="button">
-                    Itch.io
-                </a>
-            </section>
-            <!--{/TopButtons}-->
+        <!--#TitleArea#-->
+        <section class="container-s center-content title">
+            <div>
+                <!--#Title#-->
+                <h1 class="text-title center-content">Starward Reach</h1>
+                <!--#/Title#-->
+                <!--#Subtitle#-->
+                <h2 class="text-subhead">Help a young girl reach for the stars in this 2D hand-drawn platformer roguelike!</h2>
+                <!--#/Subtitle#-->
 
-            <!--{Info}-->
-            <section class="info">
+            </div>
+        </section>
+        <!--#/TitleArea#-->
+
+        <!--#BannerImg#-->
+        <section class="center-content container-s banner nopadding">
+            <img src="/assets/starward-reach/banner.png" class="fill-img">
+        </section>
+        <!--#/BannerImg#-->
+        
+        <!--#TopButtons#-->
+        <section class="links center-content">
+            <a href="https://blockoe1.itch.io/starward-reach" target="_blank" class="button">
+                Itch.io
+            </a>
+        </section>
+        <!--#/TopButtons#-->
+        
+        <!--#Info#-->
+        <section class="container-s center-content info">
+            <div>
                 <div class="info-grid">
-                    <!-- Team Size -->
+                    <!--#TeamSize#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-people-group"></i>1</h2>
+                    <!--#/TeamSize#-->
                     <div class="divider"></div>
-                    <!-- Project Duration -->
+                    <!--#Duration#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-clock"></i>Sep - Dec 2024</h2>
+                    <!--#/Duration#-->
                     <div class="divider"></div>
-                    <!-- Role -->
+                    <!--#Roles#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-id-badge"></i>Solo Developer</h2>
+                    <!--#/Roles#-->
                     <div class="divider"></div>
-                    <!-- Game Engine -->
+                    <!--#Engine#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-computer"></i>Unity</h2>
+                    <!--#/Engine#-->
                 </div>
-            </section>
-            <!--{/Info}-->
-
-            <!--{Description}-->
-            <section class="twin-grid">
+            </div>
+        </section>
+        <!--#/Info#-->
+        
+        <!--#Description#-->
+        <section class="center-content container-s">
+            <div class="twin-grid">
                 <p>
-                    Reach for the stars! In Starward Reach, you play as a young girl climbing the sky to reach the
-                    stars. As you ascend, gather new movement abilities that will help you climb. But beware! If you're
-                    shocked by the growing storm clouds, you'll be sent back too earth. Keep climbing and try to get as
-                    high a score as you can! <br><br> This game was made during the Fall 2024 Semester for my Intro to
-                    Game Development class at Bradley. Since I already had experience with Unity going into this class,
-                    I decided to challenge myself for this project by making <strong>all the art by hand</strong> and
-                    learning how to make procedurally generated levels.
+                    Reach for the stars! In Starward Reach, you play as a young girl climbing the sky to reach the stars. As you ascend, gather new movement abilities that will help you climb. But beware! If you're shocked by the growing storm clouds, you'll be sent back too earth. Keep climbing and try to get as high a score as you can! <br><br> This game was made during the Fall 2024 Semester for my Intro to Game Development class at Bradley. Since I already had experience with Unity going into this class, I decided to challenge myself for this project by making <strong>all the art by hand</strong> and learning how to make procedurally generated levels.
                 </p>
+                <!--#GameplaySlideshow#-->
                 <div class="slideshow">
                     <div class="slide-arrow prev">
                         <span>&#10094;</span>
@@ -90,44 +98,46 @@
                     <div class="slide-arrow next">
                         <span>&#10095;</span>
                     </div>
-
+                
                     <div class="slide current"><img src="/assets/starward-reach/gameplay-1.png" alt="gameplay-1.png">
-                        <h2 class="slide-label light"></h2>
-                    </div>
-                    <div class="slide next"><img src="/assets/starward-reach/gameplay-2.png" alt="gameplay-2.png">
-                        <h2 class="slide-label light"></h2>
-                    </div>
-                    <div class="slide prev"><img src="/assets/starward-reach/gameplay-3.png" alt="gameplay-3.png">
-                        <h2 class="slide-label light"></h2>
-                    </div>
-                    <div class="slide"><img src="/assets/starward-reach/gameplay-4.png" alt="gameplay-4.png">
-                        <h2 class="slide-label light"></h2>
-                    </div>
+                    <h2 class="slide-label light"></h2>
                 </div>
-            </section>
-            <!--{/Description}-->
-        </div>
-
-        <div class="container center-content">
-            <!--{OVERRIDE Contributions}-->
-            <section class="contributions container-p center-content">
-                <br>
+                    <div class="slide next"><img src="/assets/starward-reach/gameplay-2.png" alt="gameplay-2.png">
+                    <h2 class="slide-label light"></h2>
+                </div>
+                    <div class="slide prev"><img src="/assets/starward-reach/gameplay-3.png" alt="gameplay-3.png">
+                    <h2 class="slide-label light"></h2>
+                </div>
+                    <div class="slide"><img src="/assets/starward-reach/gameplay-4.png" alt="gameplay-4.png">
+                    <h2 class="slide-label light"></h2>
+                </div>
+                </div>
+                <!--#/GameplaySlideshow#-->
+            </div>
+        </section>
+        <!--#/Description#-->
+        
+        <!--#ContributionsSection#-->
+        <section class="container center-content">
+            <!--#Contributions#-->
+            <div class="contributions container-p center-content">
                 <h2 class="text-subhead">Individual Contributions: </h2>
                 <ul>
-                    <li>Programmed full <strong>procedural level generation</strong> with system in place to ensure each
-                        level is completable.</li>
+                    <li>Programmed full <strong>procedural level generation</strong> with a system in place to ensure each level is completable.</li>
                     <li>Created 65 <strong>hand-drawn</strong> sprites and backgrounds.</li>
-                    <li>Designed and coded a dynamic ability system to facilitate the rougelike game loop.</li>
-                    <li>Researched and implemented Unity controller support with rebindable controls.</li>
-                    <li>Utilized Trello to keep track of tasks and keep myself accountable.</li>
+                    <li>Designed a dynamic ability system to facilitate the rougelike game loop.</li>
+                    <li>Implemented Unity controller support with rebindable&nbsp;controls.</li>
+                    <li>Utilized Trello to keep track of tasks and keep myself&nbsp;accountable.</li>
                 </ul>
-            </section>
-            <!--{/Contributions}-->
-        </div>
+            </div>
+            <!--#Contributions#-->
+        </section>
+        <!--#/ContributionsSection#-->
 
-        <!--{FreeArea}-->
-        <!--{/FreeArea}-->
+        <!--#FreeArea#-->
+        <!--#/FreeArea#-->
     </div>
+    <!--#/PageContent#-->
 
     <div data-import="/imports/footer"></div>
 </body>
