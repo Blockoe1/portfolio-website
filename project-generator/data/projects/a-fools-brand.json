@@ -46,7 +46,14 @@
     }
   ],
   "individual-contributions": [
-    "<strong></strong>"
+    "Programmed the main enemy limb system and coordinated with our designer and artist to ensure it suited their needs.",
+    "Designed a flexible status effect system for player and enemy attacks.",
+    "Revamped the dice inspector to make editing dice <strong>2x faster</strong>.",
+    "Collaborated with our UI/UX designer to write UI code based on their requests.",
+    "Organized our team through each weekly milestone sprint, using Trello to manage the week's tasks.",
+    "Practiced scope control, as we had to scale down a usually 4 month project into 7 weeks.",
+    "Led three time weekly meetings.",
+    "Filmed and edited the game's trailer."
   ],
   "slideshow-engine": [
     {
@@ -62,5 +69,4 @@
       "caption": ""
     }
   ]
-
 }
