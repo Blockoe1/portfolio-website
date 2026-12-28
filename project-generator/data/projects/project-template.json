@@ -3,15 +3,13 @@
   "category": "game-projects",
   "subtitle": "",
   "card-tags": [
-    "<span class=\"abv-only\">Genre: </span>#Genre\"",
-    "<span class=\"abv-only\">Role: </span>#Role\"",
+    "<span class=\"abv-only\">Genre: </span>#Genre",
+    "<span class=\"abv-only\">Role: </span>#Role",
     "#Duration",
     "Unity"
   ],
-
   "main-components": {
     "banner-img": "",
-
     "buttons": [
       {
         "text": "Itch.io",
@@ -24,7 +22,6 @@
       "roles": "",
       "engine": "Unity"
     },
-
     "description-slideshow": {
       "description": "",
       "slideshow-gameplay": [
@@ -42,10 +39,8 @@
         }
       ]
     },
-
     "contributions": [
-        "<strong></strong>"
-      ]
-
+      "<strong></strong>"
+    ]
   }
 }

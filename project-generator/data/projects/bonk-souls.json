@@ -3,15 +3,13 @@
   "category": "game-projects",
   "subtitle": "Take up the sword and kill the lord of bonk in a short & comedic soulslike boss fight.",
   "card-tags": [
-    "<span class=\"abv-only\">Genre: </span>Soulslike\"",
-    "<span class=\"abv-only\">Role: </span>Solo-Dev\"",
+    "<span class=\"abv-only\">Genre: </span>Soulslike",
+    "<span class=\"abv-only\">Role: </span>Solo-Dev",
     "7 Weeks",
     "Unreal"
   ],
-
   "main-components": {
     "banner-img": "banner.png",
-
     "buttons": [
       {
         "text": "Itch.io",
@@ -24,7 +22,6 @@
       "roles": "Solo Developer",
       "engine": "Unreal"
     },
-
     "description-slideshow": {
       "description": " Take up the sword, peasant! Your Lord has failed you! It is time for you to rise, take his pitiful head, and his throne!<br><br>Bonk Souls is a short, comedic mini-soulslike where you must seize the throne from your village lord. Slash, strike, and dodge your way through a uniquely goofy but still difficult boss battle.<br><br>Just... don't get bonked.",
       "slideshow-gameplay": [
@@ -50,7 +47,6 @@
         }
       ]
     },
-
     "contributions-slideshow": {
       "contributions": [
         "Utilized <strong>Control Rig</strong> to create <strong>17 unique animations</strong> for the boss and player, and modified 21 other pre-existing&nbsp;animations.",
@@ -79,6 +75,5 @@
         }
       ]
     }
-
   }
 }
