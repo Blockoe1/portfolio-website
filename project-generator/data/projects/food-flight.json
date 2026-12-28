@@ -1,0 +1,60 @@
+{
+  "display-name": "Food Flight",
+  "category": "prototype-projects",
+  "subtitle": "Battle it out for a bite of cheeseburger while falling through the sky.",
+  "card-tags": [
+    "<span class=\"abv-only\">Genre: </span>Party Game\"",
+    "<span class=\"abv-only\">Role: </span>Programmer\"",
+    "1 Month",
+    "Unity"
+  ],
+  "banner": {
+    "type": "img",
+    "link": "gameplay-2.png"
+  },
+  "top-buttons": [
+    {
+      "text": "Itch.io",
+      "link": "https://blockoe1.itch.io/food-flight"
+    }
+  ],
+  "team-size": "4",
+  "duration": "Jan - Feb 2026",
+  "roles": "Programmer",
+  "engine": "Unity",
+  "description": "Skydive after a cheeseburger in this two-player versus party game prototype! <br><br>You're both falling through the sky, competing for who gets the most bites out of that juicy burger. Make contact with the burger to grab it and start scoring, but beware if you're hit by an obstacle or the other player's slaps it'll be knocked out of your hands for your opponent to nab. Reach the ground with the most points to claim sweet meaty victory!",
+  "slideshow-gameplay": [
+    {
+      "file": "gameplay-1.png",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-2.png",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-3.png",
+      "caption": ""
+    }
+  ],
+  "individual-contributions": [
+    "Setup systems to read gyroscope input from Nintendo Switch Pro Controllers.",
+    "Created <strong>four iterations</strong> of the movement code to make gyroscope input feel good to use.",
+    "Coordinated playtesting to gather feedback on gryoscope controls and player interactions.",
+    "Programmed main player mechanics like slapping and grabbing the burger."
+  ],
+  "slideshow-engine": [
+    {
+      "file": "engine-1.jpg",
+      "caption": ""
+    },
+    {
+      "file": "engine-2.jpg",
+      "caption": ""
+    },
+    {
+      "file": "engine-3.jpg",
+      "caption": ""
+    }
+  ]
+}
