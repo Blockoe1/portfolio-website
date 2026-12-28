@@ -6,12 +6,19 @@
 .project .text-title
 {
     color: var(--main-color-dark);
-    white-space: nowrap;
+    text-wrap: nowrap;
+    text-align: center;
 }
 
 .project section
 {
-    margin: var(--section-spacing) auto;
+    margin: 0 auto;
+    padding: var(--section-spacing) 0;
+}
+
+.project section.nopadding
+{
+    padding: 0;
 }
 
 .project .container-s
@@ -32,15 +39,15 @@
     width: 100%;
 }
 
-.project .title .text-header
+.project .title .text-title
 {
     margin-bottom: 0px;
 }
 
 .project .title .text-subhead
 {
-    margin-top: 0px;
-    margin-bottom: var(--section-spacing);
+    margin-top: 25px;
+    margin-bottom: 0;
     font-size: var(--text-m);
 }
 

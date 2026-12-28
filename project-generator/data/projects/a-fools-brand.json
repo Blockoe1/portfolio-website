@@ -1,5 +1,5 @@
 {
-  "display-name": "A Fool's Brand'",
+  "display-name": "A Fool's Brand",
   "category": "game-projects",
   "subtitle": "You have accrued massive debt to the casino and are forced to fight for your life in the betting arena to repay it.",
   "card-tags": [
@@ -28,37 +28,32 @@
       "description": "Welcome, <i>Debtor</i>, to the casino's arena!<br><br>Here, you'll engage in dice-based battles against our collection of exotic creatures to pay off your debts. Our high-class patrons are expecting some smart fighting, so choose your attacks wisely and don't disappoint us.<br><br>Acquire new dice after each encounter and build up a suite of dice that fits your playstyle.  Will you be able to escape debt, or will the house win again?",
       "slideshow-gameplay": [
         {
-          "file": "gameplay-1.jpg",
-          "caption": ""
+          "file": "gameplay-1.jpg"
         },
         {
-          "file": "gameplay-2.jpg",
-          "caption": ""
+          "file": "gameplay-2.jpg"
         },
         {
-          "file": "gameplay-3.jpg",
-          "caption": ""
+          "file": "gameplay-3.jpg"
         },
         {
-          "file": "gameplay-4.jpg",
-          "caption": ""
+          "file": "gameplay-4.jpg"
         },
         {
-          "file": "gameplay-5.jpg",
-          "caption": ""
+          "file": "gameplay-5.jpg"
         }
       ]
     },
 
     "split-contributions": {
-      "role-1": "Producer",
+      "role-1": "Production",
       "contributions-1": [
         "Organized our team through each weekly milestone sprint, using Trello to manage the week's tasks.",
         "Practiced scope control, as we had to scale down a usually 4 month project into 7 weeks.",
         "Led three time weekly meetings.",
         "Filmed and edited the game's trailer."
       ],
-      "role-2": "Programmer",
+      "role-2": "Programming",
       "contributions-2": [
         "Programmed the main enemy limb system and coordinated with our designer and artist to ensure it suited their needs.",
         "Designed a flexible status effect system for player and enemy attacks.",
