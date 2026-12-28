@@ -1,0 +1,65 @@
+{
+  "display-name": "Starward Reach",
+  "category": "game-projects",
+  "subtitle": "Help a young girl reach for the stars in this 2D hand-drawn platformer roguelike!",
+  "card-tags": [
+    "<span class=\"abv-only\">Genre: </span>Platformer\"",
+    "<span class=\"abv-only\">Role: </span>Solo-Dev\"",
+    "3 Months",
+    "Unity"
+  ],
+  "banner": {
+    "type": "img",
+    "link": "banner.png"
+  },
+  "top-buttons": [
+    {
+      "text": "Itch.io",
+      "link": "https://blockoe1.itch.io/starward-reach"
+    }
+  ],
+  "team-size": "1",
+  "duration": "Sep - Dec 2024",
+  "roles": "Solo Developer",
+  "engine": "Unity",
+  "description": "Reach for the stars! In Starward Reach, you play as a young girl climbing the sky to reach the stars. As you ascend, gather new movement abilities that will help you climb. But beware! If you're shocked by the growing storm clouds, you'll be sent back too earth. Keep climbing and try to get as high a score as you can! <br><br> This game was made during the Fall 2024 Semester for my Intro to Game Development class at Bradley. Since I already had experience with Unity going into this class, I decided to challenge myself for this project by making <strong>all the art by hand</strong> and learning how to make procedurally generated levels.",
+  "slideshow-gameplay": [
+    {
+      "file": "gameplay-1.png",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-2.png",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-3.png",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-4.png",
+      "caption": ""
+    }
+  ],
+  "individual-contributions": [
+    "Programmed full <strong>procedural level generation</strong> with system in place to ensure each level is completable.",
+    "Created 65 <strong>hand-drawn</strong> sprites and backgrounds.",
+    "Designed and coded a dynamic ability system to facilitate the rougelike game loop.",
+    "Researched and implemented Unity controller support with rebindable controls.",
+    "Utilized Trello to keep track of tasks and keep myself accountable."
+  ],
+  "slideshow-engine": [
+    {
+      "file": "engine-1.png",
+      "caption": ""
+    },
+    {
+      "file": "engine-2.png",
+      "caption": ""
+    },
+    {
+      "file": "engine-3.png",
+      "caption": ""
+    }
+  ]
+}

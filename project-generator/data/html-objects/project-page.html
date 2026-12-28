@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{Replace jkey=display-name} - Arcadia Koederitz's Portfolio</title>
+    <!-- Font Import -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Fira+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600;1,700&display=swap"
+          rel="stylesheet">
+
+    <!-- Set Website Icon-->
+    <link rel="shortcut icon" href="/assets/favicon.ico" type="image/x-icon">
+
+    <!-- Import FontAwesome Icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+          integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!--{Stylesheets}-->
+    <link rel="stylesheet" href="/css/main.css" type="text/css">
+    <link rel="stylesheet" href="/css/project.css" type="text/css">
+    <!--{/Stylesheets}-->
+
+    <!-- Import template HTML scripts -->
+    <script src="/js/jquery.js" type="text/javascript"></script>
+    <script src="/js/import.js" type="text/javascript"></script>
+    <script src="/js/slideshow.js" type="text/javascript"></script>
+</head>
+
+<body>
+    <div data-import="/imports/navbar" data-script="/js/navbar"></div>
+
+    <!-- Page Content -->
+    <div class="project page-content">
+        <div class="container-s center-content">
+            <!--{Title}-->
+            <section class="title center-content">
+                <h1 class="text-title">{Replace jkey=display-name}</h1>
+                <h2 class="text-subhead">{Replace jkey=subtitle}</h2>
+                {Banner jkey=banner}
+            </section>
+            <!--{/Title}-->
+
+            <!--{TopButtons}-->
+            <section class="links center-content">
+                {Insert jkey=top-buttons html=button}
+            </section>
+            <!--{/TopButtons}-->
+
+            <!--{Info}-->
+            <section class="info">
+                <div class="info-grid">
+                    <!-- Team Size -->
+                    <h2 class="text-subhead"><i class="fa-solid fa-people-group"></i>{Replace jkey=team-size}</h2>
+                    <div class="divider"></div>
+                    <!-- Project Duration -->
+                    <h2 class="text-subhead"><i class="fa-solid fa-clock"></i>{Replace jkey=duration}</h2>
+                    <div class="divider"></div>
+                    <!-- Role -->
+                    <h2 class="text-subhead"><i class="fa-solid fa-id-badge"></i>{Replace jkey=roles}</h2>
+                    <div class="divider"></div>
+                    <!-- Game Engine -->
+                    <h2 class="text-subhead"><i class="fa-solid fa-computer"></i>{Replace jkey=engine}</h2>
+                </div>
+            </section>
+            <!--{/Info}-->
+
+            <!--{Description}-->
+            <section class="twin-grid">
+                <p>
+                    {Replace jkey=description}
+                </p>
+                {Slideshow jkey=slideshow-gameplay}
+            </section>
+            <!--{/Description}-->
+        </div>
+
+        <div class="container center-content">
+            <!--{Contributions}-->
+            <section class="twin-grid">
+                {Slideshow jkey=slideshow-engine}
+                <div class="contributions center-content">
+                    <h2 class="text-subhead">Individual Contributions: </h2>
+                    <ul>
+                        {Insert html=contribution jkey=individual-contributions}
+                    </ul>
+                </div>
+            </section>
+            <!--{/Contributions}-->
+        </div>
+
+        <!--{FreeArea}-->
+        <!--{/FreeArea}-->
+    </div>
+
+    <div data-import="/imports/footer"></div>
+</body>
+
+</html>

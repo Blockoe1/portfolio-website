@@ -1,0 +1,70 @@
+{
+  "display-name": "Carrie In Peril",
+  "category": "game-jams",
+  "subtitle": "Search the gas-filled mines for The Stone in this 2D mining platformer.",
+  "card-tags": [
+    "<span class=\"abv-only\">Genre: </span>Platformer\"",
+    "<span class=\"abv-only\">Role: </span>Programmer\"",
+    "2 Days",
+    "Unity",
+    "Game Jam"
+  ],
+  "banner": {
+    "type": "img",
+    "link": "thumbnail.png"
+  },
+  "top-buttons": [
+    {
+      "text": "Itch.io",
+      "link": "https://soap2953.itch.io/carrie-in-peril"
+    }
+  ],
+  "team-size": "5",
+  "duration": "Sep 2025 - 48 Hours",
+  "roles": "Programmer, Artist",
+  "engine": "Unity",
+  "description": "Perrin and their trusty assistant Carrie delve into the gas-filled mines in search of The Stone. Use Carrie's... <i>unique</i> abilities to search for and avoid deadly gas as you explore the cave, mining the various ores found around to rack up a score. Will you be able to uncover the legendary Stone?",
+  "slideshow-gameplay": [
+    {
+      "file": "gameplay-1.png",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-2.png",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-3.png",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-4.png",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-5.png",
+      "caption": ""
+    }
+  ],
+  "individual-contributions": [
+    "Drew environment art and&nbsp;backgrounds.",
+    "Programmed a flexible system for gas&nbsp;damage.",
+    "Designed the main cave&nbsp;level.",
+    "Extended Carrie's flight&nbsp;behavior.",
+    "Implemented score and pause menu UI&nbsp;code."
+  ],
+  "slideshow-engine": [
+    {
+      "file": "engine-1.jpg",
+      "caption": ""
+    },
+    {
+      "file": "engine-2.jpg",
+      "caption": ""
+    },
+    {
+      "file": "engine-3.jpg",
+      "caption": ""
+    }
+  ]
+}
