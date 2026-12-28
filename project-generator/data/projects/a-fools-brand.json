@@ -1,0 +1,66 @@
+{
+  "display-name": "A Fool's Brand'",
+  "category": "game-projects",
+  "subtitle": "You have accrued massive debt to the casino and are forced to fight for your life in the betting arena to repay it.",
+  "card-tags": [
+    "<span class=\"abv-only\">Genre: </span>Turn-Based\"",
+    "<span class=\"abv-only\">Role: </span>Producer\"",
+    "7 Weeks",
+    "Unity"
+  ],
+  "banner": {
+    "type": "iframe",
+    "link": "https://www.youtube.com/embed/aTj6l765Q9Q?si=G2o9XNusQ_vUvvmb"
+  },
+  "top-buttons": [
+    {
+      "text": "itch.io",
+      "link": "https://blockoe1.itch.io/a-fools-brand"
+    }
+  ],
+  "team-size": "5",
+  "duration": "May - June 2026",
+  "roles": "Producer, Programmer",
+  "engine": "Unity",
+  "description": "Welcome, <i>Debtor</i>, to the casino's arena!<br><br>Here, you'll engage in dice-based battles against our collection of exotic creatures to pay off your debts. Our high-class patrons are expecting some smart fighting, so choose your attacks wisely and don't disappoint us.<br><br>Acquire new dice after each encounter and build up a suite of dice that fits your playstyle.  Will you be able to escape debt, or will the house win again?",
+  "slideshow-gameplay": [
+    {
+      "file": "gameplay-1.jpg",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-2.jpg",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-3.jpg",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-4.jpg",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-5.jpg",
+      "caption": ""
+    }
+  ],
+  "individual-contributions": [
+    "<strong></strong>"
+  ],
+  "slideshow-engine": [
+    {
+      "file": "engine-1.jpg",
+      "caption": ""
+    },
+    {
+      "file": "engine-2.jpg",
+      "caption": ""
+    },
+    {
+      "file": "engine-3.jpg",
+      "caption": ""
+    }
+  ]
+
+}
