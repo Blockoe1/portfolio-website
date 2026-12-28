@@ -8,61 +8,45 @@
     "1 Month",
     "Unreal"
   ],
-  "banner": {
-    "type": "img",
-    "link": "cover-image.png"
-  },
-  "top-buttons": [
-    {
-      "text": "Itch.io",
-      "link": "https://blockoe1.itch.io/ricochet"
-    }
-  ],
-  "team-size": "4",
-  "duration": "Mar 2026",
-  "roles": "Programmer, Designer",
-  "engine": "Unreal",
-  "description": "Ricochet is a stealth-based first-person shooter centered around reflecting bullets. Make your way through three puzzling levels full of patrolling robotic enemies using the unique properties of light. <br><br> Make strategic use of mirrors throughout the facility to reflect the bullets of your trusty laser pistol and take out threats covertly. Direct confrontation is... not advised.",
-  "slideshow-gameplay": [
-    {
-      "file": "gameplay-1.png",
-      "caption": ""
+  "main-components": {
+    "banner-img": "cover-image.png",
+    "buttons": [
+      {
+        "text": "Itch.io",
+        "link": "https://blockoe1.itch.io/ricochet"
+      }
+    ],
+    "info": {
+      "team-size": "4",
+      "duration": "Mar 2026",
+      "roles": "Programmer, Designer",
+      "engine": "Unreal"
     },
-    {
-      "file": "gameplay-2.png",
-      "caption": ""
+    "description-slideshow": {
+      "description": "Ricochet is a stealth-based first-person shooter centered around reflecting bullets. Make your way through three puzzling levels full of patrolling robotic enemies using the unique properties of light. <br><br> Make strategic use of mirrors throughout the facility to reflect the bullets of your trusty laser pistol and take out threats covertly. Direct confrontation is... not advised.",
+      "slideshow-gameplay": [
+        {
+          "file": "gameplay-1.png"
+        },
+        {
+          "file": "gameplay-2.png"
+        },
+        {
+          "file": "gameplay-3.png"
+        },
+        {
+          "file": "gameplay-4.png"
+        },
+        {
+          "file": "gameplay-5.png"
+        }
+      ]
     },
-    {
-      "file": "gameplay-3.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-4.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-5.png",
-      "caption": ""
-    }
-  ],
-  "individual-contributions": [
-    "Coded the button/door interaction system and player shooting using blueprints.",
-    "Designed patrolling enemy AI using <strong>Behavior Tree</strong>.",
-    "Concepted and built the entire final level.",
-    "Monitored the GitHub repo and reviewed pull request to prevent merge conflicts."
-  ],
-  "slideshow-engine": [
-    {
-      "file": "engine-1.png",
-      "caption": ""
-    },
-    {
-      "file": "engine-2.png",
-      "caption": ""
-    },
-    {
-      "file": "engine-3.png",
-      "caption": ""
-    }
-  ]
+    "contributions": [
+      "Coded the button/door interaction system and player shooting using blueprints.",
+      "Designed patrolling enemy AI using <strong>Behavior Tree</strong>.",
+      "Concepted and built the entire final level.",
+      "Monitored the GitHub repo and reviewed pull request to prevent merge conflicts."
+    ]
+  }
 }
