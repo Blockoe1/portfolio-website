@@ -9,50 +9,6 @@
     "Unity",
     "Game Jam"
   ],
-  "banner": {
-    "type": "img",
-    "link": "thumbnail.png"
-  },
-  "top-buttons": [
-    {
-      "text": "Itch.io",
-      "link": "https://soap2953.itch.io/carrie-in-peril"
-    }
-  ],
-  "team-size": "5",
-  "duration": "Sep 2025 - 48 Hours",
-  "roles": "Programmer, Artist",
-  "engine": "Unity",
-  "description": "Perrin and their trusty assistant Carrie delve into the gas-filled mines in search of The Stone. Use Carrie's... <i>unique</i> abilities to search for and avoid deadly gas as you explore the cave, mining the various ores found around to rack up a score. Will you be able to uncover the legendary Stone?",
-  "slideshow-gameplay": [
-    {
-      "file": "gameplay-1.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-2.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-3.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-4.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-5.png",
-      "caption": ""
-    }
-  ],
-  "individual-contributions": [
-    "Drew environment art and&nbsp;backgrounds.",
-    "Programmed a flexible system for gas&nbsp;damage.",
-    "Designed the main cave&nbsp;level.",
-    "Extended Carrie's flight&nbsp;behavior.",
-    "Implemented score and pause menu UI&nbsp;code."
-  ],
   "slideshow-engine": [
     {
       "file": "engine-1.jpg",
@@ -66,5 +22,54 @@
       "file": "engine-3.jpg",
       "caption": ""
     }
-  ]
+  ],
+  "main-components": {
+    "banner-img": "thumbnail.png",
+    "buttons": [
+      {
+        "text": "Itch.io",
+        "link": "https://soap2953.itch.io/carrie-in-peril"
+      }
+    ],
+    "info": {
+      "team-size": "5",
+      "duration": "Sep 2025 - 48 Hours",
+      "roles": "Programmer, Artist",
+      "engine": "Unity"
+    },
+    "description-slideshow": {
+      "description": "Perrin and their trusty assistant Carrie delve into the gas-filled mines in search of The Stone. Use Carrie's... <i>unique</i> abilities to search for and avoid deadly gas as you explore the cave, mining the various ores found around to rack up a score. Will you be able to uncover the legendary Stone?",
+      "slideshow-gameplay": [
+        {
+          "file": "gameplay-1.png"
+        },
+        {
+          "file": "gameplay-2.png"
+        },
+        {
+          "file": "gameplay-3.png"
+        },
+        {
+          "file": "gameplay-4.png"
+        },
+        {
+          "file": "gameplay-5.png"
+        }
+      ]
+    },
+    "contributions": [
+      "Drew environment art and&nbsp;backgrounds.",
+      "Programmed a flexible system for gas&nbsp;damage.",
+      "Designed the main cave&nbsp;level.",
+      "Extended Carrie's flight&nbsp;behavior.",
+      "Implemented score and pause menu UI&nbsp;code."
+    ],
+    "jam-details": {
+      "name": "2025 Kaboom's Backlog",
+      "link": "https://itch.io/jam/kabooms-game-jam-fall-2025",
+      "theme": "Two Birds, One Stone.",
+      "description": "Because this game jam was a low-stakes environment, I and three other Teaching Assitant friends (hence the name TeAm) decided to work as a team of only programmers. Despite our lack of apparent skill diversity, we all managed to utilize our secondary skills to make the game's assets entirely in-house.",
+      "photo": "jam-photo-1.jpg"
+    }
+  }
 }
