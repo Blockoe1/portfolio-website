@@ -149,11 +149,11 @@ namespace project_generator
             if (originalText != "")
             {
                 // TODO: Process section overrides.
-                Regex overrideRegex = new Regex("<!--#OVERRIDE [^<>!{}]+#-->");
+                Regex overrideRegex = new Regex("<!--#OVERRIDE [^<>!#]+#-->");
                 IEnumerable<Match> matches = overrideRegex.Matches(originalText);
                 foreach(Match match in matches)
                 {
-                    Match sectionMatch = Regex.Match(match.Value, "{.+}");
+                    Match sectionMatch = Regex.Match(match.Value, "#.+#");
                     string section = sectionMatch.Value[1..(sectionMatch.Length - 1)].Replace(OVERRIDE_PATTERN, "").Replace(" ", "");
                     // Get the original text to replace.
                     Regex endRegex = new Regex($"<!--#/{section}#-->");
@@ -163,7 +163,7 @@ namespace project_generator
                         string originalContents = originalText.Substring(match.Index, endMatch.Index + endMatch.Length - match.Index);
 
                         // Find the corresponding section in the new text and replace 
-                        Regex templateStartRegex = new Regex($"<!--#{{section}}#-->");
+                        Regex templateStartRegex = new Regex($"<!--#{section}#-->");
                         Match templateStartMatch = templateStartRegex.Match(htmlText);
                         Regex templateEndRegex = new Regex($"<!--#/{section}#-->");
                         Match templateEndMatch = templateEndRegex.Match(htmlText, templateStartMatch.Index);
