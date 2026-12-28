@@ -8,58 +8,47 @@
     "1 Month",
     "Analog"
   ],
-  "banner": {
-    "type": "img",
-    "link": "banner.jpg"
-  },
-  "top-buttons": [
-    {
-      "text": "Rule Booklet",
-      "link": "https://drive.google.com/file/d/1oKqRM5at-4mj2T6jwVExkUHRLO_rkCim/view"
-    },
-    {
-      "text": "Card Sheet",
-      "link": "https://drive.google.com/file/d/1KDnPMZ5jyIH_h2mpLED1KCjnHZGqkO6w/view"
-    }
+  "additional-stylesheets": [
+    "unknown-labyrinth.css"
   ],
-  "team-size": "4",
-  "duration": "Feb 2025",
-  "roles": "Card Designer",
-  "engine": "Analog Game",
-  "description": "\"Oh no! The adventurers are coming, but my dungeon isn't prepared yet! I guess I'll just have to build it as they explore.\" In <strong>Unknown     Labyrinth</strong>, one player plays as an evil Lich working to create a dungeon by <strong>placing room     cards</strong> that the remaining three players, the adventurers, explore. Each adventurer has their own attributes that will help them conquer the challenges the Lich presents them. If the adventurers manage to defeat one of the dungeon's bosses, then they will be victorious! But if they fall, they will be lost to the Lich's labyrinth for eternity.",
-  "slideshow-gameplay": [
-    {
-      "file": "gameplay-1.png",
-      "caption": ""
+  "main-components": {
+    "banner-img": "banner.jpg",
+    "buttons": [
+      {
+        "text": "Rule Booklet",
+        "link": "https://drive.google.com/file/d/1oKqRM5at-4mj2T6jwVExkUHRLO_rkCim/view"
+      },
+      {
+        "text": "Card Sheet",
+        "link": "https://drive.google.com/file/d/1KDnPMZ5jyIH_h2mpLED1KCjnHZGqkO6w/view"
+      }
+    ],
+    "info": {
+      "team-size": "4",
+      "duration": "Feb 2025",
+      "roles": "Card Designer",
+      "engine": "Analog Game"
     },
-    {
-      "file": "gameplay-2.png",
-      "caption": ""
+    "description-slideshow": {
+      "description": "\"Oh no! The adventurers are coming, but my dungeon isn't prepared yet! I guess I'll just have to build it as they explore.\" In <strong>Unknown     Labyrinth</strong>, one player plays as an evil Lich working to create a dungeon by <strong>placing room     cards</strong> that the remaining three players, the adventurers, explore. Each adventurer has their own attributes that will help them conquer the challenges the Lich presents them. If the adventurers manage to defeat one of the dungeon's bosses, then they will be victorious! But if they fall, they will be lost to the Lich's labyrinth for eternity.",
+      "slideshow-gameplay": [
+        {
+          "file": "gameplay-1.png"
+        },
+        {
+          "file": "gameplay-2.png"
+        },
+        {
+          "file": "gameplay-3.png"
+        }
+      ]
     },
-    {
-      "file": "gameplay-3.png",
-      "caption": ""
-    }
-  ],
-  "individual-contributions": [
-    "Organized meetings and coordinated&nbsp;discussions.",
-    "Designed the card layout.",
-    "Playtested and iterated on card effects.",
-    "Organized playtest sessions with other students.",
-    "Wrote sections of the rulebook."
-  ],
-  "slideshow-engine": [
-    {
-      "file": "engine-1.png",
-      "caption": ""
-    },
-    {
-      "file": "engine-2.png",
-      "caption": ""
-    },
-    {
-      "file": "engine-3.png",
-      "caption": ""
-    }
-  ]
+    "contributions": [
+      "Organized meetings and coordinated&nbsp;discussions.",
+      "Designed the card layout.",
+      "Playtested and iterated on card effects.",
+      "Organized playtest sessions with other students.",
+      "Wrote sections of the rulebook."
+    ]
+  }
 }
