@@ -4,94 +4,94 @@ namespace project_generator
 {
     internal static class Program
     {
-        public const string RAW_NAME_KEY = "raw-name";
-        private const string TEMPLATE_FILE_NAME = "project-template";
-        private const string CATEGORY_KEY = "category";
-
         private static readonly HtmlProcessor htmlProcessor = 
             new HtmlProcessor(Paths.websitePublicDirectory, Paths.htmlObjectsDirectory);
 
         static void Main(string[] args)
         {
             // Read all project .json files from the projects directory.
-            foreach (string projectPath in Directory.GetFiles(Paths.projectsJsonDirectory))
+
+            
+            Console.WriteLine("Welcome to portfolio website generator.");
+
+            Action? nextAction = null;
+            bool isRunning = true;
+            while(isRunning)
             {
-                // Skip the template and invalid paths.
-                if (Path.GetFileNameWithoutExtension(projectPath) == TEMPLATE_FILE_NAME || projectPath == "" || projectPath == null)
+                nextAction = Menu.DisplayMenu("\n\nEnter a choice: ",
+                    new MenuItem("Generate Project by Raw Name", m_GenerateByName),
+                    new MenuItem("Generate Project by Selection", m_GenerateBySelection),
+                    new MenuItem("Generate All Projects", m_GenerateAll)
+                );
+
+                if (nextAction == null)
                 {
-                    continue;
+                    isRunning = false;
+                    break;
                 }
-
-                GenerateProject(projectPath);
+                else
+                {
+                    nextAction?.Invoke();
+                }
             }
-
-            Console.WriteLine("\n\nFinished generating projects.\nPress enter key to exit...");
-
-            bool hasContinued = false;
-            while(!hasContinued)
-            {
-                hasContinued = Console.ReadLine() != null;
-            }
+            
         }
 
-        /// <summary>
-        /// Generates a project.html and card.html files based on the data from the corresponding .json file.
-        /// </summary>
-        /// <param name="jsonPath"></param>
-        private static void GenerateProject(string jsonPath)
+        public static void GenerateProject(string projectRawName)
         {
-            string projectRawName = Path.GetFileNameWithoutExtension(jsonPath);
+            Console.WriteLine($"Generating {projectRawName}...");
             try
             {
-                JObject projectJson = GetJObject(jsonPath);
-
-                // Write the project page file.
-                htmlProcessor.WriteHtmlFile(projectRawName, projectJson, "project-page", GetProjectSubdirectory(projectJson));
-                // Write the card file.
-                htmlProcessor.WriteHtmlFile(projectRawName, projectJson, "card", "cards");
-
-                Console.WriteLine($"Succesfully generated {projectRawName}");
+                ProjectManager.GenerateProject(projectRawName, htmlProcessor);
+                Console.WriteLine($"Successfully generated {projectRawName}.");
             }
             catch (Exception ex)
             {
                 Console.WriteLine($"Exception occurred while generating project " +
                     $"{projectRawName}.json:\n{ex}");
             }
-            
         }
 
-        public static JObject GetJObject(string jsonPath)
+
+        #region Menu Level 1
+        private static void m_GenerateByName()
         {
-            string projectRawName = Path.GetFileNameWithoutExtension(jsonPath);
-
-            // Read the contents of the json as a dictionary of strings for commands to reference.
-            string jsonString = "";
-            using (StreamReader fileReader = new(jsonPath))
+            Console.Write("\nEnter the raw name of the project to generate:");
+            string? projectRawName = Console.ReadLine();
+            if (projectRawName != null && File.Exists(Path.Combine(Paths.projectsJsonDirectory, projectRawName + ".json")))
             {
-                jsonString = fileReader.ReadToEnd();
+                GenerateProject(projectRawName);
             }
-            JObject projectObj = JObject.Parse(jsonString);
-            //Add the project's raw name to the json object.
-            projectObj.Add(RAW_NAME_KEY, projectRawName);
-
-            return projectObj;
+            else
+            {
+                Console.WriteLine($"No project named {projectRawName} exists.");
+            }
         }
 
-        /// <summary>
-        /// Gets the subdirectory corresponding to a project's category to save it's project.html file to.
-        /// </summary>
-        /// <param name="projectJson"></param>
-        /// <returns></returns>
-        /// <exception cref="Exception"></exception>
-        public static string GetProjectSubdirectory(in JObject projectJson)
+        private static void m_GenerateBySelection()
         {
-            // Get the subdirectory of the category folder that the project should go in.
-            string projectCategory = projectJson[CATEGORY_KEY]?.ToString() ?? "";
-            if (!Directory.Exists(Path.Combine(Paths.websitePublicDirectory, projectCategory)))
+            ProjectManager.RefreshProjects();
+
+            List<MenuItem> projectMenuItems = new();
+            foreach(string projectRawName in ProjectManager.Projects)
             {
-                throw new Exception($"Subdirectory {projectCategory} does not exist in the website folder's public directory.");
+                projectMenuItems.Add(new MenuItem(projectRawName, () => GenerateProject(projectRawName)));
             }
-            return projectCategory;
+
+            Action? projectAction = null;
+            projectAction = Menu.DisplayMenu("\nSelect a project to generate: ", projectMenuItems.ToArray());
+            projectAction?.Invoke();
         }
+
+        private static void m_GenerateAll()
+        {
+            Console.WriteLine("\nGenerating all projects...");
+            ProjectManager.RefreshProjects();
+            foreach(string projectRawName in ProjectManager.Projects)
+            {
+                GenerateProject(projectRawName);
+            }
+        }
+        #endregion
     }
 }

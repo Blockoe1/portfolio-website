@@ -17,7 +17,7 @@ namespace project_generator.commands
         {
             string fileName = currentJson[parameters[JSON_KEY]].ToString();
 
-            string rawName = projectJson[Program.RAW_NAME_KEY].ToString();
+            string rawName = projectJson[ProjectManager.RAW_NAME_KEY].ToString();
 
             return ASSET_SUBDIRECTORY + rawName + "/" + fileName;
         }
