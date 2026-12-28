@@ -43,25 +43,9 @@
       ]
     },
 
-    "contributions-slideshow": {
-      "individual-contributions": [
+    "contributions": [
         "<strong></strong>"
-      ],
-      "slideshow-engine": [
-        {
-          "file": "engine-1.png",
-          "caption": ""
-        },
-        {
-          "file": "engine-2.png",
-          "caption": ""
-        },
-        {
-          "file": "engine-3.png",
-          "caption": ""
-        }
       ]
-    }
 
   }
 }

@@ -8,67 +8,77 @@
     "7 Weeks",
     "Unreal"
   ],
-  "banner": {
-    "type": "img",
-    "link": "banner.png"
-  },
-  "top-buttons": [
-    {
-      "text": "Itch.io",
-      "link": "https://blockoe1.itch.io/bonk-souls"
+
+  "main-components": {
+    "banner-img": "banner.png",
+
+    "buttons": [
+      {
+        "text": "Itch.io",
+        "link": "https://blockoe1.itch.io/bonk-souls"
+      }
+    ],
+    "info": {
+      "team-size": "1",
+      "duration": "May - June 2026",
+      "roles": "Solo Developer",
+      "engine": "Unreal"
+    },
+
+    "description-slideshow": {
+      "description": " Take up the sword, peasant! Your Lord has failed you! It is time for you to rise, take his pitiful head, and his throne!<br><br>Bonk Souls is a short, comedic mini-soulslike where you must seize the throne from your village lord. Slash, strike, and dodge your way through a uniquely goofy but still difficult boss battle.<br><br>Just... don't get bonked.",
+      "slideshow-gameplay": [
+        {
+          "file": "gameplay-1.png",
+          "caption": ""
+        },
+        {
+          "file": "gameplay-2.png",
+          "caption": ""
+        },
+        {
+          "file": "gameplay-3.png",
+          "caption": ""
+        },
+        {
+          "file": "gameplay-4.png",
+          "caption": ""
+        },
+        {
+          "file": "gameplay-5.png",
+          "caption": ""
+        }
+      ]
+    },
+
+    "contributions-slideshow": {
+      "contributions": [
+        "Utilized <strong>Control Rig</strong> to create <strong>17 unique animations</strong> for the boss and player, and modified 21 other pre-existing&nbsp;animations.",
+        "Learned Unreal's <strong>Level Sequence</strong> system to create the pre-battle&nbsp;cutscene.",
+        "Used <strong>Behavior Trees</strong> to design boss AI that adapts to the&nbsp;player.",
+        "Added environment destruction to the cutscene using <strong>Chaos&nbsp;Physics</strong>.",
+        "Practiced clean blueprint organization using comments, functions, and macros which was praised by the class&nbsp;professor.",
+        "Designed and built the village environment using free FAB&nbsp;assets."
+      ],
+      "slideshow-engine": [
+        {
+          "file": "engine-1.png",
+          "caption": "The cutscene level sequence"
+        },
+        {
+          "file": "engine-2.png",
+          "caption": "Animating w/ Control Rig"
+        },
+        {
+          "file": "engine-3.png",
+          "caption": "The player blueprint"
+        },
+        {
+          "file": "engine-4.png",
+          "caption": "The boss's Behavior Tree"
+        }
+      ]
     }
-  ],
-  "team-size": "1",
-  "duration": "May - June 2026",
-  "roles": "Solo Developer",
-  "engine": "Unreal",
-  "description": " Take up the sword, peasant! Your Lord has failed you! It is time for you to rise, take his pitiful head, and his throne!<br><br>Bonk Souls is a short, comedic mini-soulslike where you must seize the throne from your village lord. Slash, strike, and dodge your way through a uniquely goofy but still difficult boss battle.<br><br>Just... don't get bonked.",
-  "slideshow-gameplay": [
-    {
-      "file": "gameplay-1.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-2.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-3.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-4.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-5.png",
-      "caption": ""
-    }
-  ],
-  "individual-contributions": [
-    "Utilized <strong>Control Rig</strong> to create <strong>17 unique animations</strong> for the boss and player, and modified 21 other pre-existing&nbsp;animations.",
-    "Learned Unreal's <strong>Level Sequence</strong> system to create the pre-battle&nbsp;cutscene.",
-    "Used <strong>Behavior Trees</strong> to design boss AI that adapts to the&nbsp;player.",
-    "Added environment destruction to the cutscene using <strong>Chaos&nbsp;Physics</strong>.",
-    "Practiced clean blueprint organization using comments, functions, and macros which was praised by the class&nbsp;professor.",
-    "Designed and built the village environment using free FAB&nbsp;assets."
-  ],
-  "slideshow-engine": [
-    {
-      "file": "engine-1.png",
-      "caption": "The cutscene level sequence"
-    },
-    {
-      "file": "engine-2.png",
-      "caption": "Animating w/ Control Rig"
-    },
-    {
-      "file": "engine-3.png",
-      "caption": "The player blueprint"
-    },
-    {
-      "file": "engine-4.png",
-      "caption": "The boss's Behavior Tree"
-    }
-  ]
+
+  }
 }
