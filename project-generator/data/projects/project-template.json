@@ -1,11 +1,12 @@
 {
-  "display-name": "Name",
+  "display-name": "",
   "category": "game-projects",
-  "subtitle": "This is a really cool project!",
+  "subtitle": "",
   "card-tags": [
     "<span class=\"abv-only\">Genre: </span>#Genre\"",
-    "Tag2",
-    "Tag3"
+    "<span class=\"abv-only\">Role: </span>#Role\"",
+    "#Duration",
+    "#Engine"
   ],
   "banner": {
     "type": "img",
@@ -14,53 +15,43 @@
   "top-buttons": [
     {
       "text": "itch.io",
-      "link": "https://evandalygamedesign.itch.io/pinewood-deerby"
+      "link": ""
     }
   ],
-  "team-size": "4",
-  "duration": "2 Days",
-  "roles": "Programmer, Designer",
+  "team-size": "",
+  "duration": "",
+  "roles": "",
   "engine": "Unity",
-  "description": "This was a really cool project that I did work on and is definitely not just a dummy test project",
-  "slideshow-main": [
+  "description": "",
+  "slideshow-gameplay": [
     {
-      "file": "screenshot-1.jpg",
-      "caption": "Screenshot 1"
+      "file": "gameplay-1.jpg",
+      "caption": ""
     },
     {
-      "file": "screenshot-2.jpg",
-      "caption": "Screenshot 2"
+      "file": "gameplay-2.jpg",
+      "caption": ""
     },
     {
-      "file": "screenshot-3.jpg",
-      "caption": "Screenshot 3"
-    },
-    {
-      "file": "screenshot-4.jpg",
-      "caption": "Screenshot 4"
+      "file": "gameplay-3.jpg",
+      "caption": ""
     }
   ],
   "individual-contributions": [
-    "<strong>Contribution 1</strong>",
-    "Contribution 2",
-    "Contribution 3"
+    "<strong></strong>"
   ],
   "slideshow-engine": [
     {
-      "file": "screenshot-1.jpg",
-      "caption": "Screenshot 1"
+      "file": "engine-1.jpg",
+      "caption": ""
     },
     {
-      "file": "screenshot-2.jpg",
-      "caption": "Screenshot 2"
+      "file": "engine-2.jpg",
+      "caption": ""
     },
     {
-      "file": "screenshot-3.jpg",
-      "caption": "Screenshot 3"
-    },
-    {
-      "file": "screenshot-4.jpg",
-      "caption": "Screenshot 4"
+      "file": "engine-3.jpg",
+      "caption": ""
     }
   ]
 
