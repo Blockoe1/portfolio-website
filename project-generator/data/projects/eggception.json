@@ -9,63 +9,54 @@
     "Unity",
     "Game Jam"
   ],
-  "banner": {
-    "type": "img",
-    "link": "banner.png"
-  },
-  "top-buttons": [
-    {
-      "text": "Itch.io",
-      "link": "https://evandalygamedesign.itch.io/eggception"
+  "main-components": {
+    "banner-img": "banner.png",
+    "buttons": [
+      {
+        "text": "Itch.io",
+        "link": "https://evandalygamedesign.itch.io/eggception"
+      }
+    ],
+    "info": {
+      "team-size": "10",
+      "duration": "Feb 2026 - 48 hours",
+      "roles": "Programmer, Designer",
+      "engine": "Unity"
+    },
+    "description-slideshow": {
+      "description": "What is eggception but an egg within an egg within an egg...?<br><br>In this boss rush, you must fight your way out and eggscape from the confines of the outermost shell. Along the way, you will face great dangers. Your brain may become scrambled. Your spirit may crack under the pressure. But, if you eggscape, you will find a hidden truth.",
+      "slideshow-gameplay": [
+        {
+          "file": "gameplay-1.png"
+        },
+        {
+          "file": "gameplay-2.png"
+        },
+        {
+          "file": "gameplay-3.png"
+        },
+        {
+          "file": "gameplay-4.png"
+        },
+        {
+          "file": "gameplay-5.png"
+        }
+      ]
+    },
+    "contributions": [
+      "Programmed the boss systems, including a <strong>state machine</strong> based boss-making tool, allowing designers to easily change boss behaviors.",
+      "Collaborated with our lead designer to implement the first boss, the Mixing Bowl, based on their design specifics.",
+      "Utilized <strong>ProBuilder</strong> to create a screen shatter transition effect for breaking through each egg layer.",
+      "Added polish effects to player attacks, such as a swing trail and&nbsp;screenshake.",
+      "Assisted with playtesting and balancing bosses based on playtester&nbsp;feedback.",
+      "Enhanced player communication by implementing telegraphs for boss&nbsp;attacks."
+    ],
+    "jam-details": {
+      "name": "2026 Crossplay Game Jam",
+      "link": "https://itch.io/jam/crossplay-gamejam",
+      "theme": "You can't make an omlette without breaking a few eggs.",
+      "description": "This team is a continuation of TeAm that worked on <a href=\"/game-jams/carrie-in-peril.html\"target=\"_blank\"><strong>Carrie in Peril</strong></a>, with all four original members returning, and the team expanding to include many new friends that are also Bradley University Teaching Assistants.",
+      "photo": "jam-photo-1.jpg"
     }
-  ],
-  "team-size": "10",
-  "duration": "Feb 2026 - 48 hours",
-  "roles": "Programmer, Designer",
-  "engine": "Unity",
-  "description": "What is eggception but an egg within an egg within an egg...?<br><br>In this boss rush, you must fight your way out and eggscape from the confines of the outermost shell. Along the way, you will face great dangers. Your brain may become scrambled. Your spirit may crack under the pressure. But, if you eggscape, you will find a hidden truth.",
-  "slideshow-gameplay": [
-    {
-      "file": "gameplay-1.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-2.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-3.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-4.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-5.png",
-      "caption": ""
-    }
-  ],
-  "individual-contributions": [
-    "Programmed the boss systems, including a <strong>state machine</strong> based boss-making tool, allowing designers to easily change boss behaviors.",
-    "Collaborated with our lead designer to implement the first boss, the Mixing Bowl, based on their design specifics.",
-    "Utilized <strong>ProBuilder</strong> to create a screen shatter transition effect for breaking through each egg layer.",
-    "Added polish effects to player attacks, such as a swing trail and&nbsp;screenshake.",
-    "Assisted with playtesting and balancing bosses based on playtester&nbsp;feedback.",
-    "Enhanced player communication by implementing telegraphs for boss&nbsp;attacks."
-  ],
-  "slideshow-engine": [
-    {
-      "file": "engine-1.jpg",
-      "caption": ""
-    },
-    {
-      "file": "engine-2.jpg",
-      "caption": ""
-    },
-    {
-      "file": "engine-3.jpg",
-      "caption": ""
-    }
-  ]
+  }
 }
