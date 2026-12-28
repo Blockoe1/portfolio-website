@@ -8,11 +8,9 @@
     "4 Months",
     "Unity"
   ],
-  "banner": {
-    "type": "img",
-    "link": ""
-  },
-  "top-buttons": [],
+  "additional-stylesheets": [
+    "graffiti-gala.css"
+  ],
   "main-components": {
     "banner-img": "banner.png",
     "buttons": [
@@ -35,20 +33,16 @@
       "description": "Welcome to FUSE City! If you look around, you can see that our streets are looking a little... bland. But that's where you come in! <br><br> Graffiti Gala is cooperative drawing experience where three players are given special <strong>spray     paint controllers</strong> and are given 90 seconds to create colorful graffiti that will go up on the city streets for all to see!",
       "slideshow-gameplay": [
         {
-          "file": "gameplay-1.jpg",
-          "caption": ""
+          "file": "gameplay-1.jpg"
         },
         {
-          "file": "gameplay-2.jpg",
-          "caption": ""
+          "file": "gameplay-2.jpg"
         },
         {
-          "file": "gameplay-3.jpg",
-          "caption": ""
+          "file": "gameplay-3.jpg"
         },
         {
-          "file": "gameplay-4.jpg",
-          "caption": ""
+          "file": "gameplay-4.jpg"
         }
       ]
     },
