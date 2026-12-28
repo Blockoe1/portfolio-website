@@ -1,0 +1,75 @@
+{
+  "display-name": "God Games Labyrinth",
+  "category": "game-projects",
+  "subtitle": "Steal treasure and evade the invincible minotaur in a 2D 4-player maze runner played on an arcade table!",
+  "card-tags": [
+    "<span class=\"abv-only\">Genre: </span>Maze Runner\"",
+    "<span class=\"abv-only\">Role: </span>Programmer\"",
+    "4 Months",
+    "Unity"
+  ],
+  "banner": {
+    "type": "img",
+    "link": "banner.jpg"
+  },
+  "top-buttons": [
+    {
+      "text": "FUSE Page",
+      "link": "https://bradleyinteractive.com/2026/exhibits/god-games-labyrinth-2/"
+    },
+    {
+      "text": "GitHub",
+      "link": "https://github.com/Blockoe1/God-Games-Labyrinth"
+    }
+  ],
+  "team-size": "8",
+  "duration": "Jan - Apr 2026",
+  "roles": "Lead Programmer",
+  "engine": "Unity",
+  "description": " The Games have begun! The gods have selected four players as their champions to enter the Minotaur's Labyrinth and gather treasure on their behalf. <br><br> In this four-player maze runner, you have 90 seconds to traverse the labyrinth collecting treasure, stealing from your opponents, and avoiding the Minotaur’s pursuit. Collect treasure for the gods, and at the end of FUSE, the god with the most treasure collected will be crowned the winner!",
+  "slideshow-gameplay": [
+    {
+      "file": "gameplay-1.jpg",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-2.png",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-3.jpg",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-4.jpg",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-5.jpg",
+      "caption": ""
+    }
+  ],
+  "individual-contributions": [
+    "Served as the main programmer, writing <strong>87%</strong> of the project's code such as player movement and abilities, treasure spawning and collecting, and gameplay UI.",
+    "Utilized <strong>Netcode for GameObjects</strong> to connect the arcade game to a separate leaderboard.",
+    "Created a <strong>State Machine</strong> based AI system to give the minotaur complex behavior.",
+    "Wrote audio and music playing code using <strong>FMOD</strong>.",
+    "Managed the GitHub repository and reviewed pull&nbsp;requests.",
+    "Collaborated with designers to make iteration to the player movement system based on critical feedback.",
+    "Coordinated with other teams, such as art and UI, to ensure assets made it into engine."
+  ],
+  "slideshow-engine": [
+    {
+      "file": "engine-1.jpg",
+      "caption": ""
+    },
+    {
+      "file": "engine-2.jpg",
+      "caption": ""
+    },
+    {
+      "file": "engine-3.jpg",
+      "caption": ""
+    }
+  ]
+}
