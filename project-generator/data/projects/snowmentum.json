@@ -8,56 +8,51 @@
     "4 Months",
     "Unity"
   ],
-  "banner": {
-    "type": "iframe",
-    "link": "https://www.youtube.com/embed/J4YWYsprkzU"
-  },
-  "top-buttons": [
-    {
-      "text": "Itch.io",
-      "link": "https://blockoe1.itch.io/snowmentum"
+  "main-components": {
+    "banner-iframe": "https://www.youtube.com/embed/J4YWYsprkzU",
+    "buttons": [
+      {
+        "text": "Itch.io",
+        "link": "https://blockoe1.itch.io/snowmentum"
+      }
+    ],
+    "info": {
+      "team-size": "5",
+      "duration": "Aug - Dec 2025",
+      "roles": "Producer, Programmer",
+      "engine": "Unity"
+    },
+    "description-slideshow": {
+      "description": "Build up your Snowmentum, destroy everything in your path, and leave snow-body unscathed!<br><br>In Snowmentum, play as a snowball as you roll down a mountain slope and destroy as much of the environment as you can.  <br><br>As your snowball grows, previously impassable obstacles become easily crushed.  Destroy objects to gain points and try to beat the leaderboard of high scores!",
+      "slideshow-gameplay": [
+        {
+          "file": "gameplay-1.jpg",
+          "caption": ""
+        },
+        {
+          "file": "gameplay-2.jpg",
+          "caption": ""
+        },
+        {
+          "file": "gameplay-3.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    "split-contributions": {
+      "role-1": "Programming",
+      "contributions-1": [
+        "Programmed <strong>91% of all game systems</strong> while balancing my duties as&nbsp;producer",
+        "Created a data-based obstacle system with <strong>ScriptableObjects</strong>, utilizing the object pooling and flyweight patterns for&nbsp;optimization.",
+        "Developed custom editor <strong>PropertyDrawers</strong> to make obstacle editing <strong>3x faster</strong> for designers"
+      ],
+      "role-2": "Production",
+      "contributions-2": [
+        "Addressed client concerns and adapted plans based on&nbsp;feedback.",
+        "Organized <strong>200 tasks</strong> via Trello across the project to keep the team&nbsp;organized.",
+        "Led weekly team meetings and discussions on upcoming&nbsp;milestones.",
+        "Created and edited a trailer displayed during game&nbsp;selection."
+      ]
     }
-  ],
-  "team-size": "5",
-  "duration": "Aug - Dec 2025",
-  "roles": "Producer, Programmer",
-  "engine": "Unity",
-  "description": "Build up your Snowmentum, destroy everything in your path, and leave snow-body unscathed!<br><br>In Snowmentum, play as a snowball as you roll down a mountain slope and destroy as much of the environment as you can.  <br><br>As your snowball grows, previously impassable obstacles become easily crushed.  Destroy objects to gain points and try to beat the leaderboard of high scores!",
-  "slideshow-gameplay": [
-    {
-      "file": "gameplay-1.jpg",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-2.jpg",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-3.jpg",
-      "caption": ""
-    }
-  ],
-  "individual-contributions": [
-    "Programmed <strong>91% of all game systems</strong> while balancing my duties as&nbsp;producer",
-    "Created a data-based obstacle system with <strong>ScriptableObjects</strong>, utilizing the object pooling and flyweight patterns for&nbsp;optimization.",
-    "Developed custom editor <strong>PropertyDrawers</strong> to make obstacle editing <strong>3x faster</strong> for designers",
-    "Addressed client concerns and adapted plans based on&nbsp;feedback.",
-    "Organized <strong>200 tasks</strong> via Trello across the project to keep the team&nbsp;organized.",
-    "Led weekly team meetings and discussions on upcoming&nbsp;milestones.",
-    "Created and edited a trailer displayed during game&nbsp;selection."
-  ],
-  "slideshow-engine": [
-    {
-      "file": "engine-1.jpg",
-      "caption": ""
-    },
-    {
-      "file": "engine-2.jpg",
-      "caption": ""
-    },
-    {
-      "file": "engine-3.jpg",
-      "caption": ""
-    }
-  ]
+  }
 }
