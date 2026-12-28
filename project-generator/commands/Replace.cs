@@ -11,7 +11,7 @@ namespace project_generator.commands
         protected override string GetReplacedString(Dictionary<string, string> parameters, in JObject currentJson, 
             in JObject projectJson, in HtmlProcessor processor)
         {
-            return GetJson(currentJson, parameters[JSON_KEY]).ToString();
+            return GetJson(currentJson, parameters[JSON_KEY], parameters).ToString();
         }
     }
 }

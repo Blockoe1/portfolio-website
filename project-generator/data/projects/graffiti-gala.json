@@ -3,68 +3,72 @@
   "category": "game-projects",
   "subtitle": "Unleash your inner street artist in this 2D networked drawing experience!",
   "card-tags": [
-    "<span class=\"abv-only\">Genre: </span>Drawing\"",
-    "<span class=\"abv-only\">Role: </span>Programmer\"",
+    "<span class=\"abv-only\">Genre: </span>Drawing",
+    "<span class=\"abv-only\">Role: </span>Programmer",
     "4 Months",
     "Unity"
   ],
-  "banner": {
-    "type": "img",
-    "link": "banner.png"
-  },
-  "top-buttons": [
-    {
-      "text": "FUSE Page",
-      "link": "https://bradleyinteractive.com/2025/exhibits/graffiti-gala/"
-    },
-    {
-      "text": "Project Log",
-      "link": "https://docs.google.com/document/d/15V5wwe4O7p5D-qYYttH5lLcdJqhaXHfEUBTGTDVg-XM/edit?tab=t.0#heading=h.6u5gza9bu05q"
-    }
+  "additional-stylesheets": [
+    "graffiti-gala.css"
   ],
-  "team-size": "11",
-  "duration": "Jan - April 2025",
-  "roles": "Network Programmer",
-  "engine": "Unity",
-  "description": "Welcome to FUSE City! If you look around, you can see that our streets are looking a little... bland. But that's where you come in! <br><br> Graffiti Gala is cooperative drawing experience where three players are given special <strong>spray     paint controllers</strong> and are given 90 seconds to create colorful graffiti that will go up on the city streets for all to see!",
-  "slideshow-gameplay": [
-    {
-      "file": "gameplay-1.jpg",
-      "caption": ""
+  "main-components": {
+    "banner-img": "banner.png",
+    "buttons": [
+      {
+        "text": "FUSE Page",
+        "link": "https://bradleyinteractive.com/2025/exhibits/graffiti-gala/"
+      },
+      {
+        "text": "Project Log",
+        "link": "https://docs.google.com/document/d/15V5wwe4O7p5D-qYYttH5lLcdJqhaXHfEUBTGTDVg-XM/edit?tab=t.0#heading=h.6u5gza9bu05q"
+      }
+    ],
+    "info": {
+      "team-size": "11",
+      "duration": "Jan - April 2025",
+      "roles": "Network Programmer",
+      "engine": "Unity"
     },
-    {
-      "file": "gameplay-2.jpg",
-      "caption": ""
+    "description-slideshow": {
+      "description": "Welcome to FUSE City! If you look around, you can see that our streets are looking a little... bland. But that's where you come in! <br><br> Graffiti Gala is cooperative drawing experience where three players are given special <strong>spray     paint controllers</strong> and are given 90 seconds to create colorful graffiti that will go up on the city streets for all to see!",
+      "slideshow-gameplay": [
+        {
+          "file": "gameplay-1.jpg"
+        },
+        {
+          "file": "gameplay-2.jpg"
+        },
+        {
+          "file": "gameplay-3.jpg"
+        },
+        {
+          "file": "gameplay-4.jpg"
+        }
+      ]
     },
-    {
-      "file": "gameplay-3.jpg",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-4.jpg",
-      "caption": ""
+    "contributions-slideshow": {
+      "contributions": [
+        "Programmed core drawing and networking systems that allow for&nbsp;collaboration.",
+        "Developed image capturing code to save player drawings as PNGs.",
+        "Collaborated with the UI team to implement the player HUD for changing colors and brush&nbsp;sizes.",
+        "Coded logic for placing graffiti on buildings in FUSE City.",
+        "Playtested and debugged network code.",
+        "Ran the booth the day of FUSE."
+      ],
+      "slideshow-engine": [
+        {
+          "file": "engine-1.png",
+          "caption": "The networked drawing system."
+        },
+        {
+          "file": "engine-2.png",
+          "caption": "Saving graffiti as screenshots."
+        },
+        {
+          "file": "engine-3.png",
+          "caption": "Placing graffiti on buildings."
+        }
+      ]
     }
-  ],
-  "individual-contributions": [
-    "Programmed core drawing and networking systems that allow for&nbsp;collaboration.",
-    "Developed image capturing code to save player drawings as PNGs.",
-    "Collaborated with the UI team to implement the player HUD for changing colors and brush&nbsp;sizes.",
-    "Coded logic for placing graffiti on buildings in FUSE City.",
-    "Playtested and debugged network code.",
-    "Ran the booth the day of FUSE."
-  ],
-  "slideshow-engine": [
-    {
-      "file": "engine-1.png",
-      "caption": "The networked drawing system."
-    },
-    {
-      "file": "engine-2.png",
-      "caption": "Saving graffiti as screenshots."
-    },
-    {
-      "file": "engine-3.png",
-      "caption": "Placing graffiti on buildings."
-    }
-  ]
+  }
 }

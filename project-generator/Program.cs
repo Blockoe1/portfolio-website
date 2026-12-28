@@ -9,9 +9,6 @@ namespace project_generator
 
         static void Main(string[] args)
         {
-            // Read all project .json files from the projects directory.
-
-            
             Console.WriteLine("Welcome to portfolio website generator.");
 
             Action? nextAction = null;

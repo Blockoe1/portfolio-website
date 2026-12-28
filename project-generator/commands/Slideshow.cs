@@ -11,8 +11,8 @@ namespace project_generator.commands
     /// </summary>
     internal class Slideshow : HtmlCommand
     {
-        private const string SLIDESHOW_FILE = "slideshow";
-        private const string SLIDESHOW_ITEM_FILE = "slideshow-item";
+        private const string SLIDESHOW_FILE = "elements/slideshow";
+        private const string SLIDESHOW_ITEM_FILE = "elements/slideshow-item";
         private const string ITEMS_MARKER = "{SlideshowItems}";
         private static readonly string[] MARKER_CLASSES = { " current", " next", " prev" };
         protected override string GetReplacedString(Dictionary<string, string> parameters, in JObject currentJson,
@@ -20,7 +20,7 @@ namespace project_generator.commands
         {
             string itemsString = "";
 
-            JToken token = GetJson(currentJson, parameters[JSON_KEY]);
+            JToken token = GetJson(currentJson, parameters[JSON_KEY], parameters);
             if (token.Type != JTokenType.Array)
             {
                 throw new JsonException($"Slideshow JSON token {parameters[JSON_KEY]} must be an array.");

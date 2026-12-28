@@ -5,26 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Eggception - Arcadia Koederitz's Portfolio</title>
-    <!-- Font Import -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Fira+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600;1,700&display=swap"
           rel="stylesheet">
 
-    <!-- Set Website Icon-->
     <link rel="shortcut icon" href="/assets/favicon.ico" type="image/x-icon">
 
-    <!-- Import FontAwesome Icons-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
           integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
           crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-    <!--{Stylesheets}-->
     <link rel="stylesheet" href="/css/main.css" type="text/css">
     <link rel="stylesheet" href="/css/project.css" type="text/css">
-    <!--{/Stylesheets}-->
+    
 
-    <!-- Import template HTML scripts -->
     <script src="/js/jquery.js" type="text/javascript"></script>
     <script src="/js/import.js" type="text/javascript"></script>
     <script src="/js/slideshow.js" type="text/javascript"></script>
@@ -33,48 +29,68 @@
 <body>
     <div data-import="/imports/navbar" data-script="/js/navbar"></div>
 
-    <!-- Page Content -->
+    <!--#PageContent#-->
     <div class="project page-content">
-        <div class="container-s center-content">
-            <!--{Title}-->
-            <section class="title center-content">
-                <h1 class="text-title">Eggception</h1>
+
+        <!--#TitleArea#-->
+        <section class="container-s center-content title">
+            <div>
+                <!--#Title#-->
+                <h1 class="text-title center-content">Eggception</h1>
+                <!--#/Title#-->
+                <!--#Subtitle#-->
                 <h2 class="text-subhead">Eggscape a sequence of eggs by battling fierce yolk-boiling bosses.</h2>
-                <img src="/assets/eggception/banner.png" class="fill-img">
-            </section>
-            <!--{/Title}-->
+                <!--#/Subtitle#-->
 
-            <!--{TopButtons}-->
-            <section class="links center-content">
-                <a href="https://evandalygamedesign.itch.io/eggception" target="_blank" class="button">
-                    Itch.io
-                </a>
-            </section>
-            <!--{/TopButtons}-->
+            </div>
+        </section>
+        <!--#/TitleArea#-->
 
-            <!--{Info}-->
-            <section class="info">
+        <!--#BannerImg#-->
+        <section class="center-content container-s banner nopadding">
+            <img src="/assets/eggception/banner.png" class="fill-img">
+        </section>
+        <!--#/BannerImg#-->
+        
+        <!--#TopButtons#-->
+        <section class="links center-content">
+            <a href="https://evandalygamedesign.itch.io/eggception" target="_blank" class="button">
+                Itch.io
+            </a>
+        </section>
+        <!--#/TopButtons#-->
+        
+        <!--#Info#-->
+        <section class="container-s center-content info">
+            <div>
                 <div class="info-grid">
-                    <!-- Team Size -->
+                    <!--#TeamSize#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-people-group"></i>10</h2>
+                    <!--#/TeamSize#-->
                     <div class="divider"></div>
-                    <!-- Project Duration -->
+                    <!--#Duration#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-clock"></i>Feb 2026 - 48 hours</h2>
+                    <!--#/Duration#-->
                     <div class="divider"></div>
-                    <!-- Role -->
+                    <!--#Roles#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-id-badge"></i>Programmer, Designer</h2>
+                    <!--#/Roles#-->
                     <div class="divider"></div>
-                    <!-- Game Engine -->
+                    <!--#Engine#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-computer"></i>Unity</h2>
+                    <!--#/Engine#-->
                 </div>
-            </section>
-            <!--{/Info}-->
-
-            <!--{Description}-->
-            <section class="twin-grid">
+            </div>
+        </section>
+        <!--#/Info#-->
+        
+        <!--#Description#-->
+        <section class="center-content container-s">
+            <div class="twin-grid">
                 <p>
                     What is eggception but an egg within an egg within an egg...?<br><br>In this boss rush, you must fight your way out and eggscape from the confines of the outermost shell. Along the way, you will face great dangers. Your brain may become scrambled. Your spirit may crack under the pressure. But, if you eggscape, you will find a hidden truth.
                 </p>
+                <!--#GameplaySlideshow#-->
                 <div class="slideshow">
                     <div class="slide-arrow prev">
                         <span>&#10094;</span>
@@ -99,35 +115,35 @@
                     <h2 class="slide-label light"></h2>
                 </div>
                 </div>
-            </section>
-            <!--{/Description}-->
-        </div>
-
-        <div class="container center-content">
-            <!--{OVERRIDE Contributions}-->
-            <section class="contributions container-p center-content">
+                <!--#/GameplaySlideshow#-->
+            </div>
+        </section>
+        <!--#/Description#-->
+        
+        <!--#ContributionsSection#-->
+        <section class="container center-content">
+            <!--#Contributions#-->
+            <div class="contributions container-p center-content">
                 <h2 class="text-subhead">Individual Contributions: </h2>
                 <ul>
-                    <li>Programmed the boss systems, including a <strong>state machine</strong> based boss-making
-                        tool, allowing designers to easily change boss behaviors.</li>
-                    <li>Collaborated with our lead designer to implement the first boss, the Mixing Bowl, based on
-                        their design specifics.</li>
-                    <li>Utilized <strong>ProBuilder</strong> to create a screen shatter transition effect for
-                        breaking through each egg layer.</li>
+                    <li>Programmed the boss systems, including a <strong>state machine</strong> based boss-making tool, allowing designers to easily change boss behaviors.</li>
+                    <li>Collaborated with our lead designer to implement the first boss, the Mixing Bowl, based on their design specifics.</li>
+                    <li>Utilized <strong>ProBuilder</strong> to create a screen shatter transition effect for breaking through each egg layer.</li>
                     <li>Added polish effects to player attacks, such as a swing trail and&nbsp;screenshake.</li>
                     <li>Assisted with playtesting and balancing bosses based on playtester&nbsp;feedback.</li>
                     <li>Enhanced player communication by implementing telegraphs for boss&nbsp;attacks.</li>
                 </ul>
-            </section>
-            <!--{/Contributions}-->
-        </div>
-
-        <!--{OVERRIDE FreeArea}-->
-        <div class="container-s center-content">
-            <section>
+            </div>
+            <!--#Contributions#-->
+        </section>
+        <!--#/ContributionsSection#-->
+        
+        <!--#JamDetails#-->
+        <section class="container-s center-content">
+            <div>
                 <h2 class="text-subhead">Jam Details</h2>
                 <div class="twin-grid">
-                    <!-- Slideshow -->
+                    <!--#OVERRIDE JamImg#-->
                     <div class="slideshow">
                         <div class="slide-arrow prev">
                             <span>&#10094;</span>
@@ -141,33 +157,34 @@
                         <div class="slide prev"><img src="/assets/eggception/jam-photo-3.jpg" alt="eggception-3"></div>
                         <div class="slide"><img src="/assets/eggception/jam-photo-4.jpg" alt="eggception-4"></div>
                     </div>
+                    <!--#/JamImg#-->
+                    <!--#JamDescription#-->
                     <div>
+                        <!-- # Project Description-->
                         <p>
-                            Created for the <a href="https://itch.io/jam/crossplay-gamejam" target="_blank">
-                                <strong>2026 Crossplay Game Jam</strong></a>, a collaborative game jam between Bradley
-                            University and 8 other universities across the midwest.
+                            This game was made for the <a href="https://itch.io/jam/crossplay-gamejam"
+                                                          target="_blank">
+                                <strong>2026 Crossplay Game&nbsp;Jam</strong></a>.
                         </p>
                         <br>
                         <p>
-                            Theme: <strong>"You can't make an omlette without breaking a few
-                                eggs."</strong>
+                            Theme: <strong>"You can't make an omlette without breaking a few eggs."</strong>
                         </p>
                         <br>
                         <p>
-                            This team is a continuation of TeAm that worked on <a href="/game-jams/carrie-in-peril.html"
-                                target="_blank">
-                                <strong>Carrie in Peril</strong></a>, with all four original members returning, and the
-                            team expanding to
-                            include
-                            many new friends that are also Bradley University Teaching Assistants.
+                            This team is a continuation of TeAm that worked on <a href="/game-jams/carrie-in-peril.html"target="_blank"><strong>Carrie in Peril</strong></a>, with all four original members returning, and the team expanding to include many new friends that are also Bradley University Teaching Assistants.
                         </p>
                     </div>
+                    <!--#/JamDescription#-->
                 </div>
+            </div>
+        </section>
+        <!--#/JamDetails#-->
 
-            </section>
-        </div>
-        <!--{/FreeArea}-->
+        <!--#FreeArea#-->
+        <!--#/FreeArea#-->
     </div>
+    <!--#/PageContent#-->
 
     <div data-import="/imports/footer"></div>
 </body>

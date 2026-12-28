@@ -85,6 +85,10 @@ namespace project_generator
         public string LoadHtmlObject(string fileName)
         {
             string htmlPath = Path.Combine(htmlObjectDirectory, fileName + ".html");
+            if (!File.Exists(htmlPath))
+            {
+                throw new FileLoadException($"No file {fileName} found at path {htmlPath}");
+            }
             using (StreamReader fileReader = new(htmlPath))
             {
                 return fileReader.ReadToEnd();
@@ -97,8 +101,9 @@ namespace project_generator
 
             string htmlText = LoadHtmlObject(prefabFile);
 
-            htmlText = ApplySectionOverrides(htmlText, htmlPath);
+            // Commands should always apply first.
             htmlText = ApplyCommands(htmlText, projectJson, projectJson);
+            htmlText = ApplySectionOverrides(htmlText, htmlPath);
 
             using (StreamWriter fileWriter = new(htmlPath, false))
             {
@@ -144,23 +149,23 @@ namespace project_generator
             if (originalText != "")
             {
                 // TODO: Process section overrides.
-                Regex overrideRegex = new Regex("<!--{OVERRIDE [^<>!{}]+}-->");
+                Regex overrideRegex = new Regex("<!--#OVERRIDE [^<>!#]+#-->");
                 IEnumerable<Match> matches = overrideRegex.Matches(originalText);
                 foreach(Match match in matches)
                 {
-                    Match sectionMatch = Regex.Match(match.Value, "{.+}");
+                    Match sectionMatch = Regex.Match(match.Value, "#.+#");
                     string section = sectionMatch.Value[1..(sectionMatch.Length - 1)].Replace(OVERRIDE_PATTERN, "").Replace(" ", "");
                     // Get the original text to replace.
-                    Regex endRegex = new Regex($"<!--{{/{section}}}-->");
+                    Regex endRegex = new Regex($"<!--#/{section}#-->");
                     Match endMatch = endRegex.Match(originalText, match.Index);
                     if (endMatch.Success)
                     {
                         string originalContents = originalText.Substring(match.Index, endMatch.Index + endMatch.Length - match.Index);
 
                         // Find the corresponding section in the new text and replace 
-                        Regex templateStartRegex = new Regex($"<!--{{{section}}}-->");
+                        Regex templateStartRegex = new Regex($"<!--#{section}#-->");
                         Match templateStartMatch = templateStartRegex.Match(htmlText);
-                        Regex templateEndRegex = new Regex($"<!--{{/{section}}}-->");
+                        Regex templateEndRegex = new Regex($"<!--#/{section}#-->");
                         Match templateEndMatch = templateEndRegex.Match(htmlText, templateStartMatch.Index);
                         if (templateStartMatch.Success && templateEndMatch.Success)
                         {

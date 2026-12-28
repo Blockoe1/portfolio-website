@@ -5,26 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pinewood Deerby - Arcadia Koederitz's Portfolio</title>
-    <!-- Font Import -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Fira+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600;1,700&display=swap"
           rel="stylesheet">
 
-    <!-- Set Website Icon-->
     <link rel="shortcut icon" href="/assets/favicon.ico" type="image/x-icon">
 
-    <!-- Import FontAwesome Icons-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
           integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
           crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-    <!--{Stylesheets}-->
     <link rel="stylesheet" href="/css/main.css" type="text/css">
     <link rel="stylesheet" href="/css/project.css" type="text/css">
-    <!--{/Stylesheets}-->
+    
 
-    <!-- Import template HTML scripts -->
     <script src="/js/jquery.js" type="text/javascript"></script>
     <script src="/js/import.js" type="text/javascript"></script>
     <script src="/js/slideshow.js" type="text/javascript"></script>
@@ -33,48 +29,68 @@
 <body>
     <div data-import="/imports/navbar" data-script="/js/navbar"></div>
 
-    <!-- Page Content -->
+    <!--#PageContent#-->
     <div class="project page-content">
-        <div class="container-s center-content">
-            <!--{Title}-->
-            <section class="title center-content">
-                <h1 class="text-title">Pinewood Deerby</h1>
+
+        <!--#TitleArea#-->
+        <section class="container-s center-content title">
+            <div>
+                <!--#Title#-->
+                <h1 class="text-title center-content">Pinewood Deerby</h1>
+                <!--#/Title#-->
+                <!--#Subtitle#-->
                 <h2 class="text-subhead">Buy, breed, and bet on deer with unique stats and abilities to make an easy five bucks.</h2>
-                <img src="/assets/pinewood-deerby/banner.png" class="fill-img">
-            </section>
-            <!--{/Title}-->
+                <!--#/Subtitle#-->
 
-            <!--{TopButtons}-->
-            <section class="links center-content">
-                <a href="https://evandalygamedesign.itch.io/pinewood-deerby" target="_blank" class="button">
-                    Itch.io
-                </a>
-            </section>
-            <!--{/TopButtons}-->
+            </div>
+        </section>
+        <!--#/TitleArea#-->
 
-            <!--{Info}-->
-            <section class="info">
+        <!--#BannerImg#-->
+        <section class="center-content container-s banner nopadding">
+            <img src="/assets/pinewood-deerby/banner.png" class="fill-img">
+        </section>
+        <!--#/BannerImg#-->
+        
+        <!--#TopButtons#-->
+        <section class="links center-content">
+            <a href="https://evandalygamedesign.itch.io/pinewood-deerby" target="_blank" class="button">
+                Itch.io
+            </a>
+        </section>
+        <!--#/TopButtons#-->
+        
+        <!--#Info#-->
+        <section class="container-s center-content info">
+            <div>
                 <div class="info-grid">
-                    <!-- Team Size -->
+                    <!--#TeamSize#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-people-group"></i>9</h2>
+                    <!--#/TeamSize#-->
                     <div class="divider"></div>
-                    <!-- Project Duration -->
+                    <!--#Duration#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-clock"></i>Nov 2026 - 2 Days</h2>
+                    <!--#/Duration#-->
                     <div class="divider"></div>
-                    <!-- Role -->
+                    <!--#Roles#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-id-badge"></i>Programmer, Designer</h2>
+                    <!--#/Roles#-->
                     <div class="divider"></div>
-                    <!-- Game Engine -->
+                    <!--#Engine#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-computer"></i>Unity</h2>
+                    <!--#/Engine#-->
                 </div>
-            </section>
-            <!--{/Info}-->
-
-            <!--{Description}-->
-            <section class="twin-grid">
+            </div>
+        </section>
+        <!--#/Info#-->
+        
+        <!--#Description#-->
+        <section class="center-content container-s">
+            <div class="twin-grid">
                 <p>
                     The first annual Pinewood Deerby is on!<br><br> Buy, breed, and race deer on your quest to make an easy 5 bucks! Each deer brings its own special qualities that can help boost you over the finish line…or lose you the race. Buy deer with unique and powerful traits in the shop or breed your own deer to mix their special traits to create a new generation of racers. Build a team of star racers sure to take the prize!
                 </p>
+                <!--#GameplaySlideshow#-->
                 <div class="slideshow">
                     <div class="slide-arrow prev">
                         <span>&#10094;</span>
@@ -93,45 +109,44 @@
                     <h2 class="slide-label light"></h2>
                 </div>
                 </div>
-            </section>
-            <!--{/Description}-->
-        </div>
-
-        <div class="container center-content">
-            <!--{OVERRIDE Contributions}-->
-            <section class="contributions center-content">
+                <!--#/GameplaySlideshow#-->
+            </div>
+        </section>
+        <!--#/Description#-->
+        
+        <!--#ContributionsSection#-->
+        <section class="container center-content">
+            <!--#Contributions#-->
+            <div class="contributions container-p center-content">
                 <h2 class="text-subhead">Individual Contributions: </h2>
                 <ul>
-                    <li>Programmed a flexible trait system utilizing <strong>C# generic programming and
-                            interfaces</strong> that allowed for easy implementation of unique effects.</li>
-                    <li>Collaborated with our lead designer to design and impelement over <strong>20 unique
-                            deer traits.</strong>
-                    </li>
+                    <li>Programmed a flexible trait system utilizing <strong>C# generic programming and interfaces</strong> that allowed for easy implementation of unique effects.</li>
+                    <li>Collaborated with our lead designer to design and impelement over <strong>20 unique deer traits.</strong></li>
                     <li>Co-authored the game's GDD during early development.</li>
-                    <li>Acted as producer to enable an <strong>flexible development style</strong> that allowed
-                        teammates
-                        to quickly move
-                        between tasks, enxuring high efficiency.</li>
-                    <li>Led bug fixing and QA efforts to ensure all traits and gameplay mechanics functioned properly.
-                    </li>
-                    <li>Provided flexible programming support to the UI and design teams.</li>
+                    <li>Acted as producer to enable an <strong>flexible development style</strong> that allowed teammates to quickly move between tasks, enxuring high efficiency.</li>
+                    <li>Led bug fixing and QA efforts to ensure all traits and gameplay mechanics functioned properly.</li>
+                    <li>Provided flexible programming support to the UI and design teams</li>
                 </ul>
-            </section>
-            <!--{/Contributions}-->
-        </div>
-
-        <!--{OVERRIDE FreeArea}-->
-        <div class="container center-content">
-            <section>
+            </div>
+            <!--#Contributions#-->
+        </section>
+        <!--#/ContributionsSection#-->
+        
+        <!--#JamDetails#-->
+        <section class="container-s center-content">
+            <div>
                 <h2 class="text-subhead">Jam Details</h2>
                 <div class="twin-grid">
-                    <!-- Slideshow -->
-                    <img src="/assets/pinewood-deerby/TeAm-FA2026-2.jpg" alt="jam-photo-1" class="img1x1">
+                    <!--#JamImg#-->
+                    <img src="/assets/pinewood-deerby/TeAm-FA2026-2.jpg" alt="jam-photo" class="img1x1">
+                    <!--#/JamImg#-->
+                    <!--#JamDescription#-->
                     <div>
+                        <!-- # Project Description-->
                         <p>
-                            Created for the <a href="https://itch.io/jam/kaboom-game-jam-2026" target="_blank">
-                                <strong>2026 Kaboom! Game Jam</strong></a>, an internal Bradley University student game
-                            jam.
+                            This game was made for the <a href="https://itch.io/jam/kaboom-game-jam-2026"
+                                                          target="_blank">
+                                <strong>2026 Kaboom! Game&nbsp;Jam</strong></a>.
                         </p>
                         <br>
                         <p>
@@ -139,24 +154,19 @@
                         </p>
                         <br>
                         <p>
-                            Once again, TeAm returns! This is the same team I worked with on <a
-                                href="/game-jams/eggception.html" target="_blank">
-                                <strong>Eggception</strong></a> and <a href="/game-jams/carrie-in-peril.html"
-                                target="_blank">
-                                <strong>Carrie in Peril</strong></a>. We lost and gained a few members, but our core
-                            design ethos of making great game jam games while having tons of fun remains.<br><br>We
-                            decided
-                            we wanted to be extra ambitious with this jam, so our team pushed itself to create a game
-                            with a high amount of technical complexity in only 2 days. It was a close call, and I
-                            learned a lot about scope control and design prioritizing from the experience.
+                            Once again, TeAm returns! This is the same team I worked with on <a href="/game-jams/eggception.html" target="_blank"><strong>Eggception</strong></a> and <a href="/game-jams/carrie-in-peril.html" target="_blank"><strong>Carrie in Peril</strong></a>. We lost and gained a few members, but our core design ethos of making great game jam games while having tons of fun remains.<br><br>We decided we wanted to be extra ambitious with this jam, so our team pushed itself to create a game with a high amount of technical complexity in only 2 days. It was a close call, and I learned a lot about scope control and design prioritizing from the experience.
                         </p>
                     </div>
+                    <!--#/JamDescription#-->
                 </div>
+            </div>
+        </section>
+        <!--#/JamDetails#-->
 
-            </section>
-        </div>
-        <!--{/FreeArea}-->
+        <!--#FreeArea#-->
+        <!--#/FreeArea#-->
     </div>
+    <!--#/PageContent#-->
 
     <div data-import="/imports/footer"></div>
 </body>

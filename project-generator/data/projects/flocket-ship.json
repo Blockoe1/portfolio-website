@@ -3,67 +3,58 @@
   "category": "game-jams",
   "subtitle": "Send flightless birds to the moon in this short, high-pressure time management game.",
   "card-tags": [
-    "<span class=\"abv-only\">Genre: </span>Time Management\"",
-    "<span class=\"abv-only\">Role: </span>Programmer\"",
+    "<span class=\"abv-only\">Genre: </span>Time Management",
+    "<span class=\"abv-only\">Role: </span>Programmer",
     "4 Days",
     "Unity",
     "Game Jam"
   ],
-  "banner": {
-    "type": "img",
-    "link": "banner.png"
-  },
-  "top-buttons": [
-    {
-      "text": "Itch.io",
-      "link": "https://blockoe1.itch.io/flocket-ship"
+  "main-components": {
+    "banner-img": "banner.png",
+    "buttons": [
+      {
+        "text": "Itch.io",
+        "link": "https://blockoe1.itch.io/flocket-ship"
+      }
+    ],
+    "info": {
+      "team-size": "12",
+      "duration": "July 2026 - 4 Days",
+      "roles": "Programmer",
+      "engine": "Unity"
+    },
+    "description-slideshow": {
+      "description": "Welcome your favorite flightless birds into space! You have 3 minutes to launch your spaceship but your crew is falling apart! Build your rocket and guide your crew through the most intense T-minus sequence in the Antarctic! <br><br> As you progress through the game, you have to make sure your crew do not panic, the rocket is safe, engineer to the audience's liking, and more!",
+      "slideshow-gameplay": [
+        {
+          "file": "gameplay-1.jpg"
+        },
+        {
+          "file": "gameplay-2.jpg"
+        },
+        {
+          "file": "gameplay-3.jpg"
+        },
+        {
+          "file": "gameplay-4.jpg"
+        },
+        {
+          "file": "gameplay-5.jpg"
+        }
+      ]
+    },
+    "contributions": [
+      "Programmed the rocket building system, including swapping parts and getting recommendations from the control room.",
+      "Implemented screen switching and scrolling in the rocket&nbsp;scene.",
+      "Performed multiple playtests and balance passes to ensure an enjoyable game loop.",
+      "Coordinated with other programmers to delegate tasks."
+    ],
+    "jam-details": {
+      "name": "2026 GMTK",
+      "link": "https://itch.io/jam/gmtk-jam-2026",
+      "theme": "Countdown.",
+      "description": "The game was rated in the <strong>top 10%</strong> on average out of over 10k entries. <br><br> Our team was made up of 12 Bradley students working together online over the summer. Working online as opposed to in-person, as we were all used to, introduced additional challenges, especially in communication and task organization. It taught me a lot about team communication and stepping up in part to help organize our programmers.",
+      "photo": "gmtk.png"
     }
-  ],
-  "team-size": "12",
-  "duration": "July 2026 - 4 Days",
-  "roles": "Programmer",
-  "engine": "Unity",
-  "description": "Welcome your favorite flightless birds into space! You have 3 minutes to launch your spaceship but your crew is falling apart! Build your rocket and guide your crew through the most intense T-minus sequence in the Antarctic! <br><br> As you progress through the game, you have to make sure your crew do not panic, the rocket is safe, engineer to the audience's liking, and more!",
-  "slideshow-gameplay": [
-    {
-      "file": "gameplay-1.jpg",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-2.jpg",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-3.jpg",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-4.jpg",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-5.jpg",
-      "caption": ""
-    }
-  ],
-  "individual-contributions": [
-    "Programmed the rocket building system, including swapping parts and getting recommendations from the control room.",
-    "Implemented screen switching and scrolling in the rocket&nbsp;scene.",
-    "Performed multiple playtests and balance passes to ensure an enjoyable game loop.",
-    "Coordinated with other programmers to delegate tasks."
-  ],
-  "slideshow-engine": [
-    {
-      "file": "engine-1.jpg",
-      "caption": ""
-    },
-    {
-      "file": "engine-2.jpg",
-      "caption": ""
-    },
-    {
-      "file": "engine-3.jpg",
-      "caption": ""
-    }
-  ]
+  }
 }

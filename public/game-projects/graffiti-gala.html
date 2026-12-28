@@ -5,27 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Graffiti Gala - Arcadia Koederitz's Portfolio</title>
-    <!-- Font Import -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Fira+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600;1,700&display=swap"
           rel="stylesheet">
 
-    <!-- Set Website Icon-->
     <link rel="shortcut icon" href="/assets/favicon.ico" type="image/x-icon">
 
-    <!-- Import FontAwesome Icons-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
           integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
           crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-    <!--{OVERRIDE Stylesheets}-->
     <link rel="stylesheet" href="/css/main.css" type="text/css">
     <link rel="stylesheet" href="/css/project.css" type="text/css">
     <link rel="stylesheet" href="/assets/graffiti-gala/graffiti-gala.css" type="text/css">
-    <!--{/Stylesheets}-->
 
-    <!-- Import template HTML scripts -->
     <script src="/js/jquery.js" type="text/javascript"></script>
     <script src="/js/import.js" type="text/javascript"></script>
     <script src="/js/slideshow.js" type="text/javascript"></script>
@@ -34,51 +29,71 @@
 <body>
     <div data-import="/imports/navbar" data-script="/js/navbar"></div>
 
-    <!-- Page Content -->
+    <!--#PageContent#-->
     <div class="project page-content">
-        <div class="container-s center-content">
-            <!--{Title}-->
-            <section class="title center-content">
-                <h1 class="text-title">Graffiti Gala</h1>
+
+        <!--#TitleArea#-->
+        <section class="container-s center-content title">
+            <div>
+                <!--#Title#-->
+                <h1 class="text-title center-content">Graffiti Gala</h1>
+                <!--#/Title#-->
+                <!--#Subtitle#-->
                 <h2 class="text-subhead">Unleash your inner street artist in this 2D networked drawing experience!</h2>
-                <img src="/assets/graffiti-gala/banner.png" class="fill-img">
-            </section>
-            <!--{/Title}-->
+                <!--#/Subtitle#-->
 
-            <!--{TopButtons}-->
-            <section class="links center-content">
-                <a href="https://bradleyinteractive.com/2025/exhibits/graffiti-gala/" target="_blank" class="button">
-                    FUSE Page
-                </a>
-                <a href="https://docs.google.com/document/d/15V5wwe4O7p5D-qYYttH5lLcdJqhaXHfEUBTGTDVg-XM/edit?tab=t.0#heading=h.6u5gza9bu05q" target="_blank" class="button">
-                    Project Log
-                </a>
-            </section>
-            <!--{/TopButtons}-->
+            </div>
+        </section>
+        <!--#/TitleArea#-->
 
-            <!--{Info}-->
-            <section class="info">
+        <!--#BannerImg#-->
+        <section class="center-content container-s banner nopadding">
+            <img src="/assets/graffiti-gala/banner.png" class="fill-img">
+        </section>
+        <!--#/BannerImg#-->
+        
+        <!--#TopButtons#-->
+        <section class="links center-content">
+            <a href="https://bradleyinteractive.com/2025/exhibits/graffiti-gala/" target="_blank" class="button">
+                FUSE Page
+            </a>
+            <a href="https://docs.google.com/document/d/15V5wwe4O7p5D-qYYttH5lLcdJqhaXHfEUBTGTDVg-XM/edit?tab=t.0#heading=h.6u5gza9bu05q" target="_blank" class="button">
+                Project Log
+            </a>
+        </section>
+        <!--#/TopButtons#-->
+        
+        <!--#Info#-->
+        <section class="container-s center-content info">
+            <div>
                 <div class="info-grid">
-                    <!-- Team Size -->
+                    <!--#TeamSize#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-people-group"></i>11</h2>
+                    <!--#/TeamSize#-->
                     <div class="divider"></div>
-                    <!-- Project Duration -->
+                    <!--#Duration#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-clock"></i>Jan - April 2025</h2>
+                    <!--#/Duration#-->
                     <div class="divider"></div>
-                    <!-- Role -->
+                    <!--#Roles#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-id-badge"></i>Network Programmer</h2>
+                    <!--#/Roles#-->
                     <div class="divider"></div>
-                    <!-- Game Engine -->
+                    <!--#Engine#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-computer"></i>Unity</h2>
+                    <!--#/Engine#-->
                 </div>
-            </section>
-            <!--{/Info}-->
-
-            <!--{Description}-->
-            <section class="twin-grid">
+            </div>
+        </section>
+        <!--#/Info#-->
+        
+        <!--#Description#-->
+        <section class="center-content container-s">
+            <div class="twin-grid">
                 <p>
                     Welcome to FUSE City! If you look around, you can see that our streets are looking a little... bland. But that's where you come in! <br><br> Graffiti Gala is cooperative drawing experience where three players are given special <strong>spray     paint controllers</strong> and are given 90 seconds to create colorful graffiti that will go up on the city streets for all to see!
                 </p>
+                <!--#GameplaySlideshow#-->
                 <div class="slideshow">
                     <div class="slide-arrow prev">
                         <span>&#10094;</span>
@@ -100,13 +115,15 @@
                     <h2 class="slide-label light"></h2>
                 </div>
                 </div>
-            </section>
-            <!--{/Description}-->
-        </div>
-
-        <div class="container center-content">
-            <!--{Contributions}-->
-            <section class="twin-grid">
+                <!--#/GameplaySlideshow#-->
+            </div>
+        </section>
+        <!--#/Description#-->
+        
+        <!--#ContributionsSection#-->
+        <section class="container center-content">
+            <div class="twin-grid">
+                <!--#EngineSlideshow#-->
                 <div class="slideshow">
                     <div class="slide-arrow prev">
                         <span>&#10094;</span>
@@ -125,6 +142,8 @@
                     <h2 class="slide-label light">Placing graffiti on buildings.</h2>
                 </div>
                 </div>
+                <!--#/EngineSlideshow#-->
+                <!--#Contributions#-->
                 <div class="contributions center-content">
                     <h2 class="text-subhead">Individual Contributions: </h2>
                     <ul>
@@ -136,12 +155,14 @@
                         <li>Ran the booth the day of FUSE.</li>
                     </ul>
                 </div>
-            </section>
-            <!--{/Contributions}-->
-        </div>
+                <!--#/Contributions#-->
+            </div>
+        
+        </section>
+        <!--#/ContributionsSection#-->
 
-        <!--{OVERRIDE FreeArea}-->
-        <div class="container center-content">
+        <!--#OVERRIDE FreeArea#-->
+        <div class="container-l center-content">
             <section class="center-content">
                 <div class="vid-grid">
                     <iframe src="https://www.youtube.com/embed/m3ZuDW2kHFU?si=lCJDoT9ClVoDgDvq"
@@ -163,8 +184,9 @@
                 </div>
             </section>
         </div>
-        <!--{/FreeArea}-->
+        <!--#/FreeArea#-->
     </div>
+    <!--#/PageContent#-->
 
     <div data-import="/imports/footer"></div>
 </body>

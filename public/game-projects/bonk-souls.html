@@ -5,26 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bonk Souls - Arcadia Koederitz's Portfolio</title>
-    <!-- Font Import -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Fira+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600;1,700&display=swap"
           rel="stylesheet">
 
-    <!-- Set Website Icon-->
     <link rel="shortcut icon" href="/assets/favicon.ico" type="image/x-icon">
 
-    <!-- Import FontAwesome Icons-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
           integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
           crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-    <!--{Stylesheets}-->
     <link rel="stylesheet" href="/css/main.css" type="text/css">
     <link rel="stylesheet" href="/css/project.css" type="text/css">
-    <!--{/Stylesheets}-->
+    
 
-    <!-- Import template HTML scripts -->
     <script src="/js/jquery.js" type="text/javascript"></script>
     <script src="/js/import.js" type="text/javascript"></script>
     <script src="/js/slideshow.js" type="text/javascript"></script>
@@ -33,48 +29,68 @@
 <body>
     <div data-import="/imports/navbar" data-script="/js/navbar"></div>
 
-    <!-- Page Content -->
+    <!--#PageContent#-->
     <div class="project page-content">
-        <div class="container-s center-content">
-            <!--{Title}-->
-            <section class="title center-content">
-                <h1 class="text-title">Bonk Souls</h1>
+
+        <!--#TitleArea#-->
+        <section class="container-s center-content title">
+            <div>
+                <!--#Title#-->
+                <h1 class="text-title center-content">Bonk Souls</h1>
+                <!--#/Title#-->
+                <!--#Subtitle#-->
                 <h2 class="text-subhead">Take up the sword and kill the lord of bonk in a short & comedic soulslike boss fight.</h2>
-                <img src="/assets/bonk-souls/banner.png" class="fill-img">
-            </section>
-            <!--{/Title}-->
+                <!--#/Subtitle#-->
 
-            <!--{TopButtons}-->
-            <section class="links center-content">
-                <a href="https://blockoe1.itch.io/bonk-souls" target="_blank" class="button">
-                    Itch.io
-                </a>
-            </section>
-            <!--{/TopButtons}-->
+            </div>
+        </section>
+        <!--#/TitleArea#-->
 
-            <!--{Info}-->
-            <section class="info">
+        <!--#BannerImg#-->
+        <section class="center-content container-s banner nopadding">
+            <img src="/assets/bonk-souls/banner.png" class="fill-img">
+        </section>
+        <!--#/BannerImg#-->
+        
+        <!--#TopButtons#-->
+        <section class="links center-content">
+            <a href="https://blockoe1.itch.io/bonk-souls" target="_blank" class="button">
+                Itch.io
+            </a>
+        </section>
+        <!--#/TopButtons#-->
+        
+        <!--#Info#-->
+        <section class="container-s center-content info">
+            <div>
                 <div class="info-grid">
-                    <!-- Team Size -->
+                    <!--#TeamSize#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-people-group"></i>1</h2>
+                    <!--#/TeamSize#-->
                     <div class="divider"></div>
-                    <!-- Project Duration -->
+                    <!--#Duration#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-clock"></i>May - June 2026</h2>
+                    <!--#/Duration#-->
                     <div class="divider"></div>
-                    <!-- Role -->
+                    <!--#Roles#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-id-badge"></i>Solo Developer</h2>
+                    <!--#/Roles#-->
                     <div class="divider"></div>
-                    <!-- Game Engine -->
+                    <!--#Engine#-->
                     <h2 class="text-subhead"><i class="fa-solid fa-computer"></i>Unreal</h2>
+                    <!--#/Engine#-->
                 </div>
-            </section>
-            <!--{/Info}-->
-
-            <!--{Description}-->
-            <section class="twin-grid">
+            </div>
+        </section>
+        <!--#/Info#-->
+        
+        <!--#Description#-->
+        <section class="center-content container-s">
+            <div class="twin-grid">
                 <p>
                      Take up the sword, peasant! Your Lord has failed you! It is time for you to rise, take his pitiful head, and his throne!<br><br>Bonk Souls is a short, comedic mini-soulslike where you must seize the throne from your village lord. Slash, strike, and dodge your way through a uniquely goofy but still difficult boss battle.<br><br>Just... don't get bonked.
                 </p>
+                <!--#GameplaySlideshow#-->
                 <div class="slideshow">
                     <div class="slide-arrow prev">
                         <span>&#10094;</span>
@@ -99,13 +115,15 @@
                     <h2 class="slide-label light"></h2>
                 </div>
                 </div>
-            </section>
-            <!--{/Description}-->
-        </div>
-
-        <div class="container center-content">
-            <!--{Contributions}-->
-            <section class="twin-grid">
+                <!--#/GameplaySlideshow#-->
+            </div>
+        </section>
+        <!--#/Description#-->
+        
+        <!--#ContributionsSection#-->
+        <section class="container center-content">
+            <div class="twin-grid">
+                <!--#EngineSlideshow#-->
                 <div class="slideshow">
                     <div class="slide-arrow prev">
                         <span>&#10094;</span>
@@ -127,6 +145,8 @@
                     <h2 class="slide-label light">The boss's Behavior Tree</h2>
                 </div>
                 </div>
+                <!--#/EngineSlideshow#-->
+                <!--#Contributions#-->
                 <div class="contributions center-content">
                     <h2 class="text-subhead">Individual Contributions: </h2>
                     <ul>
@@ -138,11 +158,13 @@
                         <li>Designed and built the village environment using free FAB&nbsp;assets.</li>
                     </ul>
                 </div>
-            </section>
-            <!--{/Contributions}-->
-        </div>
+                <!--#/Contributions#-->
+            </div>
+        
+        </section>
+        <!--#/ContributionsSection#-->
 
-        <!--{OVERRIDE FreeArea}-->
+        <!--#OVERRIDE FreeArea#-->
         <div class="container center-content">
             <section>
                 <h2 class="text-subhead">Check out the project week by week!</h2>
@@ -166,8 +188,9 @@
                 </p>
             </section>
         </div>
-        <!--{/FreeArea}-->
+        <!--#/FreeArea#-->
     </div>
+    <!--#/PageContent#-->
 
     <div data-import="/imports/footer"></div>
 </body>

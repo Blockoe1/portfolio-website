@@ -3,61 +3,54 @@
   "category": "game-jams",
   "subtitle": "Buy, breed, and bet on deer with unique stats and abilities to make an easy five bucks.",
   "card-tags": [
-    "<span class=\"abv-only\">Genre: </span>Strategy\"",
-    "<span class=\"abv-only\">Role: </span>Programmer\"",
+    "<span class=\"abv-only\">Genre: </span>Strategy",
+    "<span class=\"abv-only\">Role: </span>Programmer",
     "2 Days",
     "Unity",
     "Game Jam"
   ],
-  "banner": {
-    "type": "img",
-    "link": "banner.png"
-  },
-  "top-buttons": [
-    {
-      "text": "Itch.io",
-      "link": "https://evandalygamedesign.itch.io/pinewood-deerby"
+  "main-components": {
+    "banner-img": "banner.png",
+    "buttons": [
+      {
+        "text": "Itch.io",
+        "link": "https://evandalygamedesign.itch.io/pinewood-deerby"
+      }
+    ],
+    "info": {
+      "team-size": "9",
+      "duration": "Nov 2026 - 2 Days",
+      "roles": "Programmer, Designer",
+      "engine": "Unity"
+    },
+    "description-slideshow": {
+      "description": "The first annual Pinewood Deerby is on!<br><br> Buy, breed, and race deer on your quest to make an easy 5 bucks! Each deer brings its own special qualities that can help boost you over the finish line…or lose you the race. Buy deer with unique and powerful traits in the shop or breed your own deer to mix their special traits to create a new generation of racers. Build a team of star racers sure to take the prize!",
+      "slideshow-gameplay": [
+        {
+          "file": "gameplay-1.png"
+        },
+        {
+          "file": "gameplay-2.png"
+        },
+        {
+          "file": "gameplay-3.png"
+        }
+      ]
+    },
+    "contributions": [
+      "Programmed a flexible trait system utilizing <strong>C# generic programming and interfaces</strong> that allowed for easy implementation of unique effects.",
+      "Collaborated with our lead designer to design and impelement over <strong>20 unique deer traits.</strong>",
+      "Co-authored the game's GDD during early development.",
+      "Acted as producer to enable an <strong>flexible development style</strong> that allowed teammates to quickly move between tasks, enxuring high efficiency.",
+      "Led bug fixing and QA efforts to ensure all traits and gameplay mechanics functioned properly.",
+      "Provided flexible programming support to the UI and design teams"
+    ],
+    "jam-details": {
+      "name": "2026 Kaboom!",
+      "link": "https://itch.io/jam/kaboom-game-jam-2026",
+      "theme": "An easy five bucks.",
+      "description": "Once again, TeAm returns! This is the same team I worked with on <a href=\"/game-jams/eggception.html\" target=\"_blank\"><strong>Eggception</strong></a> and <a href=\"/game-jams/carrie-in-peril.html\" target=\"_blank\"><strong>Carrie in Peril</strong></a>. We lost and gained a few members, but our core design ethos of making great game jam games while having tons of fun remains.<br><br>We decided we wanted to be extra ambitious with this jam, so our team pushed itself to create a game with a high amount of technical complexity in only 2 days. It was a close call, and I learned a lot about scope control and design prioritizing from the experience.",
+      "photo": "TeAm-FA2026-2.jpg"
     }
-  ],
-  "team-size": "9",
-  "duration": "Nov 2026 - 2 Days",
-  "roles": "Programmer, Designer",
-  "engine": "Unity",
-  "description": "The first annual Pinewood Deerby is on!<br><br> Buy, breed, and race deer on your quest to make an easy 5 bucks! Each deer brings its own special qualities that can help boost you over the finish line…or lose you the race. Buy deer with unique and powerful traits in the shop or breed your own deer to mix their special traits to create a new generation of racers. Build a team of star racers sure to take the prize!",
-  "slideshow-gameplay": [
-    {
-      "file": "gameplay-1.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-2.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-3.png",
-      "caption": ""
-    }
-  ],
-  "individual-contributions": [
-    ">Programmed a flexible trait system utilizing <strong>C# generic programming and interfaces</strong> that allowed for easy implementation of unique effects.",
-    "Collaborated with our lead designer to design and impelement over <strong>20 unique deer traits.",
-    "Co-authored the game's GDD during early development.",
-    "Acted as producer to enable an <strong>flexible development style</strong> that allowed teammates to quickly move between tasks, enxuring high efficiency.",
-    "Led bug fixing and QA efforts to ensure all traits and gameplay mechanics functioned properly.",
-    "Provided flexible programming support to the UI and design teams"
-  ],
-  "slideshow-engine": [
-    {
-      "file": "engine-1.jpg",
-      "caption": ""
-    },
-    {
-      "file": "engine-2.jpg",
-      "caption": ""
-    },
-    {
-      "file": "engine-3.jpg",
-      "caption": ""
-    }
-  ]
+  }
 }
