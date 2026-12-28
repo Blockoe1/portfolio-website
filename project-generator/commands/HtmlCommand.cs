@@ -59,8 +59,12 @@ namespace project_generator.commands
         /// <returns></returns>
         protected static JObject GetAutoTokenObject(JToken token)
         {
-            JObject jObj = token.ToObject<JObject>();
-            if (jObj == null)
+            JObject jObj;
+            if (token.Type == JTokenType.Object)
+            {
+                jObj = token.ToObject<JObject>();
+            }
+            else
             {
                 // If the array token isn't an object, create one as a wrapper around the token's value, which
                 // will be stored under the "auto" key.
