@@ -8,62 +8,46 @@
     "1 Year",
     "Unity"
   ],
-  "banner": {
-    "type": "iframe",
-    "link": "https://www.youtube.com/embed/oQW74DyFU2o?si=wDMt0-R-J3YA-cTk"
-  },
-  "top-buttons": [
-    {
-      "text": "Itch.io",
-      "link": "https://blockoe1.itch.io/twin-orbit"
-    }
-  ],
-  "team-size": "1",
-  "duration": "May 2023 - April 2024",
-  "roles": "Solo Developer",
-  "engine": "Unity",
-  "description": "When the Lunar colony's main computer broke down, a pair of twins were stranded on the moon. With their movements in sync, the twins must navigate the ruined colony to repair key modules to make it habitable again. Pay attention to each twin's movements and position to solve puzzles and progress through the colony. Oh, but watch out for the security lasers!",
-  "slideshow-gameplay": [
-    {
-      "file": "gameplay-1.png",
-      "caption": ""
+  "main-components": {
+    "banner-iframe": "https://www.youtube.com/embed/oQW74DyFU2o?si=wDMt0-R-J3YA-cTk",
+    "buttons": [
+      {
+        "text": "Itch.io",
+        "link": "https://blockoe1.itch.io/twin-orbit"
+      }
+    ],
+    "info": {
+      "team-size": "1",
+      "duration": "May 2023 - April 2024",
+      "roles": "Solo Developer",
+      "engine": "Unity"
     },
-    {
-      "file": "gameplay-2.png",
-      "caption": ""
+    "description-slideshow": {
+      "description": "When the Lunar colony's main computer broke down, a pair of twins were stranded on the moon. With their movements in sync, the twins must navigate the ruined colony to repair key modules to make it habitable again. Pay attention to each twin's movements and position to solve puzzles and progress through the colony. Oh, but watch out for the security lasers!",
+      "slideshow-gameplay": [
+        {
+          "file": "gameplay-1.png"
+        },
+        {
+          "file": "gameplay-2.png"
+        },
+        {
+          "file": "gameplay-3.png"
+        },
+        {
+          "file": "gameplay-4.png"
+        },
+        {
+          "file": "gameplay-5.png"
+        }
+      ]
     },
-    {
-      "file": "gameplay-3.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-4.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-5.png",
-      "caption": ""
-    }
-  ],
-  "individual-contributions": [
-    "Designed 25 unique&nbsp;puzzles.",
-    "Animated in-game cutscenes using the <strong>Unity Timeline</strong>.",
-    "Created 2D pixel-art characters and environments.",
-    "Programmed main mechanics such as interactable objects and player controls.",
-    "Researched and debugged errors."
-  ],
-  "slideshow-engine": [
-    {
-      "file": "engine-1.png",
-      "caption": ""
-    },
-    {
-      "file": "engine-2.png",
-      "caption": ""
-    },
-    {
-      "file": "engine-3.png",
-      "caption": ""
-    }
-  ]
+    "contributions": [
+      "Designed 25 unique&nbsp;puzzles.",
+      "Animated in-game cutscenes using the <strong>Unity Timeline</strong>.",
+      "Created 2D pixel-art characters and environments.",
+      "Programmed main mechanics such as interactable objects and player controls.",
+      "Researched and debugged errors."
+    ]
+  }
 }
