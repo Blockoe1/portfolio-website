@@ -8,50 +8,60 @@
     "#Duration",
     "Unity"
   ],
-  "banner": {
-    "type": "img",
-    "link": "banner.png"
-  },
-  "top-buttons": [
-    {
-      "text": "Itch.io",
-      "link": ""
+
+  "main-components": {
+    "banner-img": "",
+
+    "buttons": [
+      {
+        "text": "Itch.io",
+        "link": ""
+      }
+    ],
+    "info": {
+      "team-size": "",
+      "duration": "",
+      "roles": "",
+      "engine": "Unity"
+    },
+
+    "description-slideshow": {
+      "description": "",
+      "slideshow-gameplay": [
+        {
+          "file": "gameplay-1.png",
+          "caption": ""
+        },
+        {
+          "file": "gameplay-2.png",
+          "caption": ""
+        },
+        {
+          "file": "gameplay-3.png",
+          "caption": ""
+        }
+      ]
+    },
+
+    "contributions-slideshow": {
+      "individual-contributions": [
+        "<strong></strong>"
+      ],
+      "slideshow-engine": [
+        {
+          "file": "engine-1.png",
+          "caption": ""
+        },
+        {
+          "file": "engine-2.png",
+          "caption": ""
+        },
+        {
+          "file": "engine-3.png",
+          "caption": ""
+        }
+      ]
     }
-  ],
-  "team-size": "",
-  "duration": "",
-  "roles": "",
-  "engine": "Unity",
-  "description": "",
-  "slideshow-gameplay": [
-    {
-      "file": "gameplay-1.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-2.png",
-      "caption": ""
-    },
-    {
-      "file": "gameplay-3.png",
-      "caption": ""
-    }
-  ],
-  "individual-contributions": [
-    "<strong></strong>"
-  ],
-  "slideshow-engine": [
-    {
-      "file": "engine-1.png",
-      "caption": ""
-    },
-    {
-      "file": "engine-2.png",
-      "caption": ""
-    },
-    {
-      "file": "engine-3.png",
-      "caption": ""
-    }
-  ]
+
+  }
 }

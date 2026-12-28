@@ -85,6 +85,10 @@ namespace project_generator
         public string LoadHtmlObject(string fileName)
         {
             string htmlPath = Path.Combine(htmlObjectDirectory, fileName + ".html");
+            if (!File.Exists(htmlPath))
+            {
+                throw new FileLoadException($"No file {fileName} found at path {htmlPath}");
+            }
             using (StreamReader fileReader = new(htmlPath))
             {
                 return fileReader.ReadToEnd();
@@ -97,8 +101,9 @@ namespace project_generator
 
             string htmlText = LoadHtmlObject(prefabFile);
 
-            htmlText = ApplySectionOverrides(htmlText, htmlPath);
+            // Commands should always apply first.
             htmlText = ApplyCommands(htmlText, projectJson, projectJson);
+            htmlText = ApplySectionOverrides(htmlText, htmlPath);
 
             using (StreamWriter fileWriter = new(htmlPath, false))
             {

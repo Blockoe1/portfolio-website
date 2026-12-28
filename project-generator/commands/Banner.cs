@@ -11,13 +11,13 @@ namespace project_generator.commands
     /// </summary>
     internal class Banner : HtmlCommand
     {
-        private const string BANNER_FILE_PREFIX = "banner-";
+        private const string BANNER_FILE_PREFIX = "elements/banner-";
         protected const string TYPE_KEY = "type";
 
         protected override string GetReplacedString(Dictionary<string, string> parameters, in JObject currentJson,
             in JObject projectJson, in HtmlProcessor processor)
         {
-            JObject bannerJson = GetJson(currentJson, parameters[JSON_KEY]).ToObject<JObject>();
+            JObject bannerJson = GetJson(currentJson, parameters[JSON_KEY], parameters).ToObject<JObject>();
             if (bannerJson == null)
             {
                 throw new JsonException("Json for banner must be an object.");

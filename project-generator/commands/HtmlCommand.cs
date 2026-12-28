@@ -10,6 +10,11 @@ namespace project_generator.commands
     {
         // Key used in commands to denote which json token should be used for this command.
         protected const string  JSON_KEY = "jkey";
+        private const string OPTIONAL_KEY = "required";
+        protected const string AUTO_OBJECT_KEY = "auto";
+
+        protected class SkipCommandException : Exception { }
+
         public string RunCommand(string projectHtml, in JObject currentJson, in JObject projectJson, in HtmlProcessor processor)
         {
             // Use Regex to find all instances of the tag to replace.
@@ -20,7 +25,16 @@ namespace project_generator.commands
                 // Get the proper indentation, so that indentation matches.
                 string indent = GetIndentation(projectHtml, currentMatch.Index);
 
-                string replacementString = ApplyIndent(GetReplacedString(GetCommandParams(currentMatch.Value), currentJson, projectJson, processor), indent);
+                string replacementString = "";
+                try
+                {
+                    replacementString = ApplyIndent(GetReplacedString(GetCommandParams(currentMatch.Value), currentJson, projectJson, processor), indent);
+                }
+                catch (SkipCommandException)
+                {
+                    // Do nothing, simply replace with an empty string.
+                }
+                    
                 if (replacementString == currentMatch.Value)
                 {
                     throw new StackOverflowException("Infinite HtmlCommand found.");
@@ -35,6 +49,25 @@ namespace project_generator.commands
             }
 
             return projectHtml;
+        }
+
+        /// <summary>
+        /// Convers a JToken into a JObj.  If the token does not represent an object, get a newly created 
+        /// object only storing the token at the key "auto."
+        /// </summary>
+        /// <param name="token"></param>
+        /// <returns></returns>
+        protected static JObject GetAutoTokenObject(JToken token)
+        {
+            JObject jObj = token.ToObject<JObject>();
+            if (jObj == null)
+            {
+                // If the array token isn't an object, create one as a wrapper around the token's value, which
+                // will be stored under the "auto" key.
+                jObj = new JObject();
+                jObj.Add(AUTO_OBJECT_KEY, token);
+            }
+            return jObj;
         }
 
         private static string GetIndentation(string projectHtml, int index)
@@ -63,7 +96,7 @@ namespace project_generator.commands
         /// </summary>
         /// <param name="commandString"></param>
         /// <returns></returns>
-        private Dictionary<string, string> GetCommandParams(in string commandString)
+        private static Dictionary<string, string> GetCommandParams(in string commandString)
         {
             Dictionary<string, string> parameters = new();
 
@@ -82,12 +115,20 @@ namespace project_generator.commands
             return parameters;
         }
 
-        protected JToken GetJson(in JObject obj, string key)
+        protected static JToken GetJson(in JObject obj, string key, in Dictionary<string, string> parameters)
         {
             JToken? token = obj[key];
             if (token == null)
             {
-                throw new NullReferenceException($"No key {key} found in {obj.Path}");
+                if (parameters.TryGetValue(OPTIONAL_KEY, out string? value1) && value1 == "false")
+                {
+                    throw new SkipCommandException();
+                }
+                else
+                {
+                    throw new NullReferenceException($"No key {key} found in {obj.Path}");
+                }
+                
             }
             return token;
         }
