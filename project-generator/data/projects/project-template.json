@@ -10,7 +10,7 @@
   ],
   "banner": {
     "type": "img",
-    "link": "banner.jpg"
+    "link": "banner.png"
   },
   "top-buttons": [
     {
@@ -25,15 +25,15 @@
   "description": "",
   "slideshow-gameplay": [
     {
-      "file": "gameplay-1.jpg",
+      "file": "gameplay-1.png",
       "caption": ""
     },
     {
-      "file": "gameplay-2.jpg",
+      "file": "gameplay-2.png",
       "caption": ""
     },
     {
-      "file": "gameplay-3.jpg",
+      "file": "gameplay-3.png",
       "caption": ""
     }
   ],
@@ -42,15 +42,15 @@
   ],
   "slideshow-engine": [
     {
-      "file": "engine-1.jpg",
+      "file": "engine-1.png",
       "caption": ""
     },
     {
-      "file": "engine-2.jpg",
+      "file": "engine-2.png",
       "caption": ""
     },
     {
-      "file": "engine-3.jpg",
+      "file": "engine-3.png",
       "caption": ""
     }
   ]

@@ -1,0 +1,63 @@
+{
+  "display-name": "Pinewood Deerby",
+  "category": "game-jams",
+  "subtitle": "Buy, breed, and bet on deer with unique stats and abilities to make an easy five bucks.",
+  "card-tags": [
+    "<span class=\"abv-only\">Genre: </span>Strategy\"",
+    "<span class=\"abv-only\">Role: </span>Programmer\"",
+    "2 Days",
+    "Unity",
+    "Game Jam"
+  ],
+  "banner": {
+    "type": "img",
+    "link": "banner.png"
+  },
+  "top-buttons": [
+    {
+      "text": "Itch.io",
+      "link": "https://evandalygamedesign.itch.io/pinewood-deerby"
+    }
+  ],
+  "team-size": "9",
+  "duration": "Nov 2026 - 2 Days",
+  "roles": "Programmer, Designer",
+  "engine": "Unity",
+  "description": "The first annual Pinewood Deerby is on!<br><br> Buy, breed, and race deer on your quest to make an easy 5 bucks! Each deer brings its own special qualities that can help boost you over the finish line…or lose you the race. Buy deer with unique and powerful traits in the shop or breed your own deer to mix their special traits to create a new generation of racers. Build a team of star racers sure to take the prize!",
+  "slideshow-gameplay": [
+    {
+      "file": "gameplay-1.png",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-2.png",
+      "caption": ""
+    },
+    {
+      "file": "gameplay-3.png",
+      "caption": ""
+    }
+  ],
+  "individual-contributions": [
+    ">Programmed a flexible trait system utilizing <strong>C# generic programming and interfaces</strong> that allowed for easy implementation of unique effects.",
+    "Collaborated with our lead designer to design and impelement over <strong>20 unique deer traits.",
+    "Co-authored the game's GDD during early development.",
+    "Acted as producer to enable an <strong>flexible development style</strong> that allowed teammates to quickly move between tasks, enxuring high efficiency.",
+    "Led bug fixing and QA efforts to ensure all traits and gameplay mechanics functioned properly.",
+    "Provided flexible programming support to the UI and design teams"
+  ],
+  "slideshow-engine": [
+    {
+      "file": "engine-1.jpg",
+      "caption": ""
+    },
+    {
+      "file": "engine-2.jpg",
+      "caption": ""
+    },
+    {
+      "file": "engine-3.jpg",
+      "caption": ""
+    }
+  ]
+}
